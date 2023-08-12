@@ -1,4 +1,4 @@
-# ℹ️ Overview
+## ℹ️ Overview
 🔥 SiegeWar adds a war system to Towny.
 ⚔️ In SiegeWar, wars are decided by Sieges:
 Each siege is a "King Of The Hill" battle, which takes place on the border of a town.
@@ -9,7 +9,7 @@ Defenders: A defending town + its nation + its allies.
 🌍 Geopolitical Results:
 If the attackers win, they can Plunder the town.
 If the attackers win, they can Capture the town and add it to their nation.
-# 🛡️ Assign Military Ranks
+## 🛡️ Assign Military Ranks
 👉 Before players can participate in sieges, kings/mayors must assign military ranks.
 💂 Nation Military Ranks:
 Private, Sergeant, Lieutenant, Captain, Major, Colonel: Can gain Battle Points.
