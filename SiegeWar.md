@@ -16,14 +16,14 @@ Private, Sergeant, Lieutenant, Captain, Major, Colonel: Can gain Battle Points.
 General: As above, plus can assign nation military ranks, start/abandon sieges, and plunder/capture.
 💂 Town Military Ranks:
 Guard: Can gain battle points.
-🔥 Start Siege
+## 🔥 Start Siege
 ⛳ On Thursday, as a nation king or general, place a non-white banner in the wilderness near a town:
 This is the Siege Banner.
 This action will start a new siege at the town.
 Each nation can have a maximum of 3 offensive sieges at any one time.
 💰 The nation deposits $20/plot into a War Chest:
 This money will be automatically recovered later, by the eventual winner of the siege.
-🧱 Prepare for Battle
+## 🧱 Prepare for Battle
 🎪 On Friday, prepare your army and your allies (if you have any) for battle!
 ⌚ On Saturday, wait for a Battle Session to begin:
 Each siege has a maximum duration of 7 Battle Sessions.
@@ -33,7 +33,7 @@ Each battle session lasts 1 hour.
 General Chat, /lc, and /tell are disabled during the Battle Session (and for 10 minutes after).
 /tc, /nc, /ac are not affected, so that players can continue to chat with their battlefield team-mates.
 ☢️ During each Battle Session, PVP protections are disabled in a 300 block radius around the Siege Banner (the Siege Zone).
-⚔️ Fight !
+## ⚔️ Fight !
 ⏩ Spawn to the Siege:
 When a battle session starts, 2 Battle Commanders are automatically designated for each Siege, 1 for the attackers, 1 for the defenders.
 To be designated a Battle Commander, a player must be a King or General, an official siege participant, in the Siege-Zone, and online.
@@ -56,7 +56,7 @@ The Siege Balance is capped on either end, at -20,000 and +20,000.
 As a siege attacker, place an all-white banner in the wilderness near the town to abandon the attack.
 🏳️ Surrender defence:
 As a siege defender, place an all-white banner in the wilderness near the town to surrender the defence.
-🏆 Win Siege
+## 🏆 Win Siege
 📝 Siege Outcome
 After 7 battle sessions have occurred, the Siege Outcome is determined:
 Conquest Siege:
@@ -95,7 +95,7 @@ Invade: No
 Demoralization: Yes ... attacker gets -1500 Siege Balance to all sieges they start, for 7 days.
 🔥 ❌ Siege Immunity After the siege, the town receives Siege Immunity for 7 days. During this time the town cannot be re-attacked.
 🧑‍🌾 ❌ Revolt Immunity After the siege, the town received Revolt Immunity for 3 days. During this time the town cannot revolt.
-🎁 Plunder & Invade
+## 🎁 Plunder & Invade
 💰 Plunder Town:
 As king/general whose nation has won a siege, place a chest in the wilderness near the town.
 This action will rob the town of $40/plot, and deposit it in the nation bank.
@@ -108,13 +108,13 @@ That the former king will receive a Nation Refund of 80% of the new-nation price
 This money can collected using /sw collect
 The captured town will be in an Occupied state, and cannot leave the nation using /n leave
 Rather, to leave the nation, it must revolt (see next section).
-🗽 Escape Occupation
+## 🗽 Escape Occupation
 🧑‍🌾 As the mayor of a town which has been captured, you can free your town via a Revolt Siege:
 Place a non-white banner outside the town.
 This action will immediately remove the occupation, and will start a Revolt Siege.
 If the town wins the Revolt Siege, it remains free from occupation.
 If the town loses the Revolt Siege, the occupier can re-invade, and plunder.
-⌨️ Player Commands
+## ⌨️ Player Commands
 🛡️ Assign Military Ranks:
 Town - /t rank add [player name] [rank] - As a mayor, assign Guard ranks.
 Nation - /n rank add [player name] [rank] - As a king, assign any nation military rank e.g. private, sergeant, lieutenant, captain, * ⏩ Spawn to Siege
@@ -147,7 +147,7 @@ Whichever nation owns that Guardian Town, can instantly subvert and capture your
 🔧 Configure Personal Preferences:
 /sw preference bossbar on|off - Toggle the bossbars on and off.
 /sw preference beacon on|off - Toggle the beacon beam on and off.
-⌨️ Admin Commands
+## ⌨️ Admin Commands
 Reload the SiegeWar config & language files - /swa reload.
 Set siege immunities - /swa siegeimmunity [alltowns/nation/town] ...
 Set revolt immunities - /swa revoltimmunity [alltowns/nation/town] ...
