@@ -147,38 +147,6 @@ Whichever nation owns that Guardian Town, can instantly subvert and capture your
 🔧 Configure Personal Preferences:
 /sw preference bossbar on|off - Toggle the bossbars on and off.
 /sw preference beacon on|off - Toggle the beacon beam on and off.
-## ⌨️ Admin Commands
-Reload the SiegeWar config & language files - /swa reload.
-Set siege immunities - /swa siegeimmunity [alltowns/nation/town] ...
-Set revolt immunities - /swa revoltimmunity [alltowns/nation/town] ...
-End a siege (Siege ends, and winner is decided by current Siege Balance) - /swa siege [town name] end.
-Remove a siege (Siege is removed with no winner) - /swa siege [town_name] remove
-Set Siege Balance - /swa siege [town name] setbalance [balance].
-Set the siege plundered flag - /swa siege[town name] setplundered [true/false].
-Set the siege captured flag - /swa town [town name] setcaptured [true/false].
-Set town occupation - /swa town [town name] setoccupued [true/false].
-Set town peacefulness - /swa town [town name] setpeacefulness [true/false].
-👇 Admin Guide
-Follow the Installation Guide
-Follow the [Installation Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation) carefully.
-Manage Rollout
-Give players a few days to prepare before enabling the system.
-👇 Moderator Guide
-Add the following rules for players:
-📜 No surrounding of towns with other towns.
-📜 Always put the siege banner at the general height of the town, and where the enemy can, absent your army, reach it without difficulty.
-📜 No griefing at the SiegeZone, but small military constructions like walls & small-forts are ok.
-Know the basics of the system
-Be familiar with the basic features, actions, and commands of the system, as detailed in this user-guide.
-🔧 Support
-If you find a bug with SiegeWar, log a bug ticket [here](https://github.com/TownyAdvanced/SiegeWar/issues/new/choose).
-If you have a suggestion for a SiegeWar improvement, log a suggestion ticket [here](https://github.com/TownyAdvanced/SiegeWar/issues/new/choose).
-If you have a question about SiegeWar, ask in the Towny discord server, on the "Support" channel, [here](https://discord.gg/2zsJRwaEUp).
-ℹ️ NOTE ON SPECIFIC VALUES IN THIS GUIDE
-Any specific values on this page (e.g. 30%, 2, 70) are just defaults - Almost all values can be modified in the SiegeWar config.yml file, to suit individual servers.
-
-
-
 
 
 
