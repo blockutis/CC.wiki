@@ -1,15 +1,15 @@
 ## ℹ️ Overview
 
 * 🔥 SiegeWar adds a war system to Towny.
-  * ⚔️ In SiegeWar, wars are decided by Sieges:
-* Each siege is a "King Of The Hill" battle, which takes place on the border of a town.
-* Each siege has a maximum 7 hours of fight time, spread over the course of a weekend.
-🤼 Each siege has 2 opposing teams:
-Attackers: An attacking nation + its allies.
-Defenders: A defending town + its nation + its allies.
-🌍 Geopolitical Results:
-If the attackers win, they can Plunder the town.
-If the attackers win, they can Capture the town and add it to their nation.
+* ⚔️ In SiegeWar, wars are decided by Sieges:
+  * Each siege is a "King Of The Hill" battle, which takes place on the border of a town.
+  * Each siege has a maximum 7 hours of fight time, spread over the course of a weekend.
+* 🤼 Each siege has 2 opposing teams:
+  * Attackers: An attacking nation + its allies.
+  * Defenders: A defending town + its nation + its allies.
+* 🌍 Geopolitical Results:
+  * If the attackers win, they can Plunder the town.
+  * If the attackers win, they can Capture the town and add it to their nation.
 ## 🛡️ Assign Military Ranks
 👉 Before players can participate in sieges, kings/mayors must assign military ranks.
 💂 Nation Military Ranks:
