@@ -119,14 +119,14 @@
 ## ⌨️ Player Commands
 * 🛡️ Assign Military Ranks:
   * Town - `/t rank add [player name] [rank]` - As a mayor, assign Guard ranks.
-  * Nation - /n rank add [player name] [rank] - As a king, assign any nation military rank e.g. private, sergeant, lieutenant, captain, * ⏩ Spawn to Siege
+  * Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, * ⏩ Spawn to Siege
   * /sw spawn <besieged town> - Spawn to a siege.
 * ℹ️ View Information:
-  * Siege - /sw hud [town name] - Toggle a HUD on/off, to monitor the progress of a particular siege.
-  * Town - /t or /t here or /t [town name] - View detailed information about the siege on the town (if any).
-  * Nation - /n [nation name] - View the list of sieges the nation is involved in (if any). major, colonel, or general. As a general, assign any of these except general.
+  * Siege - `/sw hud [town name]` - Toggle a HUD on/off, to monitor the progress of a particular siege.
+  * Town - `/t` or `/t here` or `/t [town name]` - View detailed information about the siege on the town (if any).
+  * Nation - `/n [nation name]` - View the list of sieges the nation is involved in (if any). `major`, `colonel`, or `general`. As a general, assign any of these except `general`.
 * 💸 Pay Soldiers:
-  * /sw nation paysoldiers <amount> - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
+  * `/sw nation paysoldiers <amount>` - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
 * 💵 Collect Money:
   * /sw collect - As a soldier, collect any income due to you from Military Salary or Nation Refunds.
 * 🤑 Set Occupation Tax:
