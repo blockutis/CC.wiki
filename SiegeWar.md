@@ -1,7 +1,7 @@
 ## ℹ️ Overview
 
 * 🔥 SiegeWar adds a war system to Towny.
- * ⚔️ In SiegeWar, wars are decided by Sieges:
+  * ⚔️ In SiegeWar, wars are decided by Sieges:
 * Each siege is a "King Of The Hill" battle, which takes place on the border of a town.
 * Each siege has a maximum 7 hours of fight time, spread over the course of a weekend.
 🤼 Each siege has 2 opposing teams:
