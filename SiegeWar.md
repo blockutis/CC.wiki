@@ -18,7 +18,7 @@
 * 💂 Town Military Ranks:
   * **Guard**: Can gain battle points.
 ## 🔥 Start Siege
-* ⛳ On Thursday, as a nation king or general, place a non-white banner in the **wilderness near a town**:
+* ⛳ On Thursday, as a nation king or general, place a non-white banner in the wilderness near a town:
   * This is the **Siege Banner**.
   * This action will start a new siege at the town.
   * Each nation can have a maximum of 3 offensive sieges at any one time.
