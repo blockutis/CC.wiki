@@ -59,41 +59,41 @@
   * As a siege defender, place an all-white banner in the wilderness near the town to surrender the defence.
 ## 🏆 Win Siege
 * 📝 Siege Outcome
-After 7 battle sessions have occurred, the Siege Outcome is determined:
-Conquest Siege:
-Siege Balance more than +4999 (or Town Surrender): Decisive Attacker Victory
-Warchest: Attacker
-Plunder: Full
-Invade: Yes
-Siege Balance 0 to +4999: Close Attacker Victory
-Warchest: 50/50 split attacker/defender
-Plunder: 1/2
-Invade: Yes
-Siege Balance 0 to -4999: Close Defender Victory
-Warchest: 50/50 split attacker/defender
-Plunder: No
-Invade: No
-Siege Balance less than -4999 (or Attacker Abandon): Decisive Defender Victory
-Warchest: Defender
-Plunder: No
-Invade: No
-Revolt Siege:
-Siege Balance more than +4999 (or Town Surrender): Decisive Attacker Victory
-Plunder: Full
-Invade: Yes
-Demoralization: No
-Siege Balance 0 to +4999: Close Attacker Victory
-Plunder: 1/2
-Invade: Yes
-Demoralization: No
-Siege Balance 0 to -4999: Close Defender Victory
-Plunder: No
-Invade: No
-Demoralization: No
-Siege Balance less than -4999 (or Attacker Abandon): Decisive Defender Victory
-Plunder: No
-Invade: No
-Demoralization: Yes ... attacker gets -1500 Siege Balance to all sieges they start, for 7 days.
+  * After 7 battle sessions have occurred, the Siege Outcome is determined:
+    * Conquest Siege:
+      * Siege Balance more than +4999 (or Town Surrender): Decisive Attacker Victory
+        * Warchest: Attacker
+        * Plunder: Full
+        * Invade: Yes
+      * Siege Balance 0 to +4999: Close Attacker Victory
+        * Warchest: 50/50 split attacker/defender
+        * Plunder: 1/2
+        * Invade: Yes
+      * Siege Balance 0 to -4999: Close Defender Victory
+        * Warchest: 50/50 split attacker/defender
+        * Plunder: No
+        * Invade: No
+      * Siege Balance less than -4999 (or Attacker Abandon): Decisive Defender Victory
+        * Warchest: Defender
+        * Plunder: No
+        * Invade: No
+    * Revolt Siege:
+      * Siege Balance more than +4999 (or Town Surrender): Decisive Attacker Victory
+        * Plunder: Full
+        * Invade: Yes
+        * Demoralization: No
+      * Siege Balance 0 to +4999: Close Attacker Victory
+        * Plunder: 1/2
+        * Invade: Yes
+        * Demoralization: No
+      * Siege Balance 0 to -4999: Close Defender Victory
+        * Plunder: No
+        * Invade: No
+        * Demoralization: No
+      * Siege Balance less than -4999 (or Attacker Abandon): Decisive Defender Victory
+        * Plunder: No
+        * Invade: No
+        * Demoralization: Yes ... attacker gets -1500 Siege Balance to all sieges they start, for 7 days.
 * 🔥 ❌ Siege Immunity After the siege, the town receives Siege Immunity for 7 days. During this time the town cannot be re-attacked.
 * 🧑‍🌾 ❌ Revolt Immunity After the siege, the town received Revolt Immunity for 3 days. During this time the town cannot revolt.
 ## 🎁 Plunder & Invade
