@@ -107,8 +107,8 @@
     * This action will capture the town, adding it to the victories nation.
   * If the capture town was the last town in nation, that nation will be disbanded!
     * That the former king will receive a **Nation Refund** of 80% of the new-nation price.
-    * This money can collected using /sw collect
-  * The captured town will be in an **Occupied** state, and cannot leave the nation using /n leave
+    * This money can collected using **/sw collect**
+  * The captured town will be in an **Occupied** state, and cannot leave the nation using **/n leave**
     * Rather, to leave the nation, it must revolt (see next section).
 ## 🗽 Escape Occupation
 * 🧑‍🌾 As the mayor of a town which has been captured, you can free your town via a **Revolt Siege**:
@@ -142,7 +142,7 @@
       * Residents cannot receive nation-military ranks.
       * Town becomes vulnerable to being **Subverted** by nearby nations.
     * _How Subverting Works_:
-      * The largest (by num-townblocks), non-sieged, non-peaceful, town within 1,200 blocks of your peaceful town is your **Guardian Town**
+      * The largest _(by num-townblocks)_, non-sieged, non-peaceful, town within 1,200 blocks of your peaceful town is your **Guardian Town**
       * Whichever nation owns that Guardian Town, can instantly subvert and capture your peaceful town, by placing a non-white banner on your town border.
 * ☮️ Make Town Non-Peaceful:
   * `/t toggle neutral` - As a mayor, declare your town to be Non-Peaceful. The Non-Peaceful state will be confirmed in 7 days (2 if the town is new).
