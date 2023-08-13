@@ -42,8 +42,8 @@
 * 💯 Capture Banner:
   * As a **Official Siege Participant** _(a military-ranked player on one of the teams)_, move close to the Siege Banner.
   * A **Banner Capture Session** will start.
-  * If you remain close to the Siege Banner for 7 minutes, you will Capture the Banner for your team, and will be added to the Banner Control List.
-  * Your team will automatically get 30 Battle Points each minute for each player on the **Banner Control List**.
+  * If you remain close to the Siege Banner for 7 minutes, you will Capture the Banner for your team, and will be added to the **Banner Control List**.
+  * Your team will automatically get 30 Battle Points each minute for each player on the Banner Control List.
   * If a team steals battle control from the enemy team, this is a **Banner Control Reversal**. The reversing team get an x3 boost to their timed-point-generation rate.
 * 💯 Kill Enemy Players:
   * As a soldier in the Siege-Zone, kill an enemy Official Siege Participant of military rank, for a reward of 150 Battle Points.
