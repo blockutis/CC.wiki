@@ -13,55 +13,55 @@
 ## 🛡️ Assign Military Ranks
 * 👉 Before players can participate in sieges, kings/mayors must assign military ranks.
 * 💂 Nation Military Ranks:
-  * Private, Sergeant, Lieutenant, Captain, Major, Colonel: Can gain Battle Points.
-  * General: As above, plus can assign nation military ranks, start/abandon sieges, and plunder/capture.
+  * **Private, Sergeant, Lieutenant, Captain, Major, Colonel**: Can gain Battle Points.
+  * **General**: As above, plus can assign nation military ranks, start/abandon sieges, and plunder/capture.
 * 💂 Town Military Ranks:
-  * Guard: Can gain battle points.
+  * **Guard**: Can gain battle points.
 ## 🔥 Start Siege
-* ⛳ On Thursday, as a nation king or general, place a non-white banner in the wilderness near a town:
-  * This is the Siege Banner.
+* ⛳ On Thursday, as a nation king or general, place a non-white banner in the **wilderness near a town**:
+  * This is the **Siege Banner**.
   * This action will start a new siege at the town.
   * Each nation can have a maximum of 3 offensive sieges at any one time.
-* 💰 The nation deposits $20/plot into a War Chest:
+* 💰 The nation deposits $20/plot into a **War Chest**:
   * This money will be automatically recovered later, by the eventual winner of the siege.
 ## 🧱 Prepare for Battle
 * 🎪 On Friday, prepare your army and your allies (if you have any) for battle!
-* ⌚ On Saturday, wait for a Battle Session to begin:
+* ⌚ On Saturday, wait for a **Battle Session** to begin:
   * Each siege has a maximum duration of 7 Battle Sessions.
   * There are 7 battle sessions spread over the course of each weekend.
   * Each battle session lasts 1 hour.
 * 🍏 During each battle sessions, temporary chat restrictions are activated to reduce toxicity:
   * General Chat, /lc, and /tell are disabled during the Battle Session (and for 10 minutes after).
   * /tc, /nc, /ac are not affected, so that players can continue to chat with their battlefield team-mates.
-* ☢️ During each Battle Session, PVP protections are disabled in a 300 block radius around the Siege Banner (the Siege Zone).
+* ☢️ During each Battle Session, PVP protections are disabled in a 300 block radius around the Siege Banner (the **Siege Zone**).
 ## ⚔️ Fight !
 * ⏩ Spawn to the Siege:
-  * When a battle session starts, 2 Battle Commanders are automatically designated for each Siege, 1 for the attackers, 1 for the defenders.
+  * When a battle session starts, 2 **Battle Commanders** are automatically designated for each Siege, 1 for the attackers, 1 for the defenders.
   * To be designated a Battle Commander, a player must be a King or General, an official siege participant, in the Siege-Zone, and online.
   * During the battle Session, if your team's battle commander is alive and in the Siege-Zone, run `/sw spawn <town>`, to teleport to them.
 * 💯 Capture Banner:
-  * As a Official Siege Participant (a military-ranked player on one of the teams), move close to the Siege Banner.
-  * A Banner Capture Session will start.
+  * As a **Official Siege Participant** _(a military-ranked player on one of the teams)_, move close to the Siege Banner.
+  * A **Banner Capture Session** will start.
   * If you remain close to the Siege Banner for 7 minutes, you will Capture the Banner for your team, and will be added to the Banner Control List.
-  * Your team will automatically get 30 Battle Points each minute for each player on the Banner Control List.
-  * If a team steals battle control from the enemy team, this is a Banner Control Reversal. The reversing team get an x3 boost to their timed-point-generation rate.
+  * Your team will automatically get 30 Battle Points each minute for each player on the **Banner Control List**.
+  * If a team steals battle control from the enemy team, this is a **Banner Control Reversal**. The reversing team get an x3 boost to their timed-point-generation rate.
 * 💯 Kill Enemy Players:
   * As a soldier in the Siege-Zone, kill an enemy Official Siege Participant of military rank, for a reward of 150 Battle Points.
   * When a player dies in a SiegeZone, their equipment does not drop, but degrades by 5%.
 * 🦍 Win Battle:
   * When the Battle Session ends:
     * The team with the best Battle Points score is declared the battle-winner.
-    * Both teams get their battle points applied to the Siege Balance.
+    * Both teams get their battle points applied to the **Siege Balance**.
   * The Siege Balance is capped on either end, at -20,000 and +20,000.
 * 🏳️ Abandon attack:
   * As a siege attacker, place an all-white banner in the wilderness near the town to abandon the attack.
 * 🏳️ Surrender defence:
   * As a siege defender, place an all-white banner in the wilderness near the town to surrender the defence.
 ## 🏆 Win Siege
-* 📝 Siege Outcome
+* 📝 **Siege Outcome**
   * After 7 battle sessions have occurred, the Siege Outcome is determined:
     * Conquest Siege:
-      * Siege Balance more than +4999 (or Town Surrender): **Decisive Attacker Victory**
+      * Siege Balance more than +4999 _(or Town Surrender)_: **Decisive Attacker Victory**
         * Warchest: Attacker
         * Plunder: Full
         * Invade: Yes
@@ -73,12 +73,12 @@
         * Warchest: 50/50 split attacker/defender
         * Plunder: No
         * Invade: No
-      * Siege Balance less than -4999 (or Attacker Abandon): **Decisive Defender Victory**
+      * Siege Balance less than -4999 _(or Attacker Abandon)_: **Decisive Defender Victory**
         * Warchest: Defender
         * Plunder: No
         * Invade: No
     * Revolt Siege:
-      * Siege Balance more than +4999 (or Town Surrender): **Decisive Attacker Victory**
+      * Siege Balance more than +4999 _(or Town Surrender)_: **Decisive Attacker Victory**
         * Plunder: Full
         * Invade: Yes
         * Demoralization: No
