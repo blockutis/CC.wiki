@@ -50,8 +50,8 @@
   * When a player dies in a SiegeZone, their equipment does not drop, but degrades by 5%.
 * 🦍 Win Battle:
   * When the Battle Session ends:
-  * The team with the best Battle Points score is declared the battle-winner.
-  * Both teams get their battle points applied to the Siege Balance.
+    * The team with the best Battle Points score is declared the battle-winner.
+    * Both teams get their battle points applied to the Siege Balance.
   * The Siege Balance is capped on either end, at -20,000 and +20,000.
 * 🏳️ Abandon attack:
   * As a siege attacker, place an all-white banner in the wilderness near the town to abandon the attack.
