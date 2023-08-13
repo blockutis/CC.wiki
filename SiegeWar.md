@@ -118,22 +118,22 @@
   * If the town loses the Revolt Siege, the occupier can re-invade, and plunder.
 ## ⌨️ Player Commands
 * 🛡️ Assign Military Ranks:
-Town - /t rank add [player name] [rank] - As a mayor, assign Guard ranks.
-Nation - /n rank add [player name] [rank] - As a king, assign any nation military rank e.g. private, sergeant, lieutenant, captain, * ⏩ Spawn to Siege
-/sw spawn <besieged town> - Spawn to a siege.
+  * Town - `/t rank add [player name] [rank]` - As a mayor, assign Guard ranks.
+  * Nation - /n rank add [player name] [rank] - As a king, assign any nation military rank e.g. private, sergeant, lieutenant, captain, * ⏩ Spawn to Siege
+  * /sw spawn <besieged town> - Spawn to a siege.
 * ℹ️ View Information:
-Siege - /sw hud [town name] - Toggle a HUD on/off, to monitor the progress of a particular siege.
-Town - /t or /t here or /t [town name] - View detailed information about the siege on the town (if any).
-Nation - /n [nation name] - View the list of sieges the nation is involved in (if any). major, colonel, or general. As a general, assign any of these except general.
+  * Siege - /sw hud [town name] - Toggle a HUD on/off, to monitor the progress of a particular siege.
+  * Town - /t or /t here or /t [town name] - View detailed information about the siege on the town (if any).
+  * Nation - /n [nation name] - View the list of sieges the nation is involved in (if any). major, colonel, or general. As a general, assign any of these except general.
 * 💸 Pay Soldiers:
-/sw nation paysoldiers <amount> - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
+  * /sw nation paysoldiers <amount> - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
 * 💵 Collect Money:
-/sw collect - As a soldier, collect any income due to you from Military Salary or Nation Refunds.
+  * /sw collect - As a soldier, collect any income due to you from Military Salary or Nation Refunds.
 * 🤑 Set Occupation Tax:
-/n set occupationtax <rate> - As a king, set your nation's occupation tax-rate. Generally you don't need to run this command, as your nation will automatically use the highest rate. Once you run this command, your nation's rate will no longer track the server configured maximum.
-/n set occupationtax max - As a king, set your nation's occupation tax to track the server configured maximum.
+  * /n set occupationtax <rate> - As a king, set your nation's occupation tax-rate. Generally you don't need to run this command, as your nation will automatically use the highest rate. Once you run this command, your nation's rate will no longer track the server configured maximum.
+  * /n set occupationtax max - As a king, set your nation's occupation tax to track the server configured maximum.
 * ☮️ Make Town Peaceful:
-/swa town togglepeacefulness - As a mayor, declare your town to be peaceful. The peaceful state will be confirmed in 7 days (2 if the town is new).
+  * /swa town togglepeacefulness - As a mayor, declare your town to be peaceful. The peaceful state will be confirmed in 7 days (2 if the town is new).
 Advantages:
 Town becomes immune to siege attack.
 Town gets a public /t spawn.
