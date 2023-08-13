@@ -38,7 +38,7 @@
 * ⏩ Spawn to the Siege:
   * When a battle session starts, 2 Battle Commanders are automatically designated for each Siege, 1 for the attackers, 1 for the defenders.
   * To be designated a Battle Commander, a player must be a King or General, an official siege participant, in the Siege-Zone, and online.
-  * During the battle Session, if your team's battle commander is alive and in the Siege-Zone, run /sw spawn <town>, to teleport to them.
+  * During the battle Session, if your team's battle commander is alive and in the Siege-Zone, run `/sw spawn <town>`, to teleport to them.
 * 💯 Capture Banner:
   * As a Official Siege Participant (a military-ranked player on one of the teams), move close to the Siege Banner.
   * A Banner Capture Session will start.
