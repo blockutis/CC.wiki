@@ -95,7 +95,7 @@
         * Invade: No
         * Demoralization: Yes ... attacker gets -1500 Siege Balance to all sieges they start, for 7 days.
 
-* 🔥 ❌ Siege Immunity After the siege, the town receives Siege Immunity for 7 days. During this time the town cannot be re-attacked.
+* 🔥 ❌ **Siege Immunity** After the siege, the town receives **Siege Immunity** for 7 days. During this time the town cannot be re-attacked.
 * 🧑‍🌾 ❌ **Revolt Immunity** After the siege, the town receives **Revolt Immunity** for 3 days. During this time the town cannot revolt.
 ## 🎁 Plunder & Invade
 * 💰 Plunder Town:
