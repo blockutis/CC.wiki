@@ -61,57 +61,57 @@
 * 📝 Siege Outcome
   * After 7 battle sessions have occurred, the Siege Outcome is determined:
     * Conquest Siege:
-      * Siege Balance more than +4999 (or Town Surrender): Decisive Attacker Victory
+      * Siege Balance more than +4999 (or Town Surrender): **Decisive Attacker Victory**
         * Warchest: Attacker
         * Plunder: Full
         * Invade: Yes
-      * Siege Balance 0 to +4999: Close Attacker Victory
+      * Siege Balance 0 to +4999: **Close Attacker Victory**
         * Warchest: 50/50 split attacker/defender
         * Plunder: 1/2
         * Invade: Yes
-      * Siege Balance 0 to -4999: Close Defender Victory
+      * Siege Balance 0 to -4999: **Close Defender Victory**
         * Warchest: 50/50 split attacker/defender
         * Plunder: No
         * Invade: No
-      * Siege Balance less than -4999 (or Attacker Abandon): Decisive Defender Victory
+      * Siege Balance less than -4999 (or Attacker Abandon): **Decisive Defender Victory**
         * Warchest: Defender
         * Plunder: No
         * Invade: No
     * Revolt Siege:
-      * Siege Balance more than +4999 (or Town Surrender): Decisive Attacker Victory
+      * Siege Balance more than +4999 (or Town Surrender): **Decisive Attacker Victory**
         * Plunder: Full
         * Invade: Yes
         * Demoralization: No
-      * Siege Balance 0 to +4999: Close Attacker Victory
+      * Siege Balance 0 to +4999: **Close Attacker Victory**
         * Plunder: 1/2
         * Invade: Yes
         * Demoralization: No
-      * Siege Balance 0 to -4999: Close Defender Victory
+      * Siege Balance 0 to -4999: **Close Defender Victory**
         * Plunder: No
         * Invade: No
         * Demoralization: No
-      * Siege Balance less than -4999 (or Attacker Abandon): Decisive Defender Victory
+      * Siege Balance less than -4999 _(or Attacker Abandon)_: **Decisive Defender Victory**
         * Plunder: No
         * Invade: No
         * Demoralization: Yes ... attacker gets -1500 Siege Balance to all sieges they start, for 7 days.
 
 * 🔥 ❌ Siege Immunity After the siege, the town receives Siege Immunity for 7 days. During this time the town cannot be re-attacked.
-* 🧑‍🌾 ❌ Revolt Immunity After the siege, the town received Revolt Immunity for 3 days. During this time the town cannot revolt.
+* 🧑‍🌾 ❌ **Revolt Immunity** After the siege, the town receives **Revolt Immunity** for 3 days. During this time the town cannot revolt.
 ## 🎁 Plunder & Invade
 * 💰 Plunder Town:
   * As king/general whose nation has won a siege, place a chest in the wilderness near the town.
   * This action will rob the town of $40/plot, and deposit it in the nation bank.
-  * A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
+  * A plundered town cannot fall due to the money loss _(it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment)_.
 * 🚩 Capture Town:
   * As king/general whose nation has won a siege, place a non-white banner in the wilderness near the town:
     * This action will capture the town, adding it to the victories nation.
   * If the capture town was the last town in nation, that nation will be disbanded!
-    * That the former king will receive a Nation Refund of 80% of the new-nation price.
+    * That the former king will receive a **Nation Refund** of 80% of the new-nation price.
     * This money can collected using /sw collect
-  * The captured town will be in an Occupied state, and cannot leave the nation using /n leave
+  * The captured town will be in an **Occupied** state, and cannot leave the nation using /n leave
     * Rather, to leave the nation, it must revolt (see next section).
 ## 🗽 Escape Occupation
-* 🧑‍🌾 As the mayor of a town which has been captured, you can free your town via a Revolt Siege:
+* 🧑‍🌾 As the mayor of a town which has been captured, you can free your town via a **Revolt Siege**:
   * Place a non-white banner outside the town.
   * This action will immediately remove the occupation, and will start a Revolt Siege.
   * If the town wins the Revolt Siege, it remains free from occupation.
@@ -120,7 +120,7 @@
 * 🛡️ Assign Military Ranks:
   * Town - `/t rank add [player name] [rank]` - As a mayor, assign Guard ranks.
   * Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, * ⏩ Spawn to Siege
-  * /sw spawn <besieged town> - Spawn to a siege.
+  * `/sw spawn <besieged town>` - Spawn to a siege.
 * ℹ️ View Information:
   * Siege - `/sw hud [town name]` - Toggle a HUD on/off, to monitor the progress of a particular siege.
   * Town - `/t` or `/t here` or `/t [town name]` - View detailed information about the siege on the town (if any).
@@ -128,27 +128,27 @@
 * 💸 Pay Soldiers:
   * `/sw nation paysoldiers <amount>` - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
 * 💵 Collect Money:
-  * /sw collect - As a soldier, collect any income due to you from Military Salary or Nation Refunds.
+  * `/sw collect` - As a soldier, collect any income due to you from Military Salary or Nation Refunds.
 * 🤑 Set Occupation Tax:
-  * /n set occupationtax <rate> - As a king, set your nation's occupation tax-rate. Generally you don't need to run this command, as your nation will automatically use the highest rate. Once you run this command, your nation's rate will no longer track the server configured maximum.
-  * /n set occupationtax max - As a king, set your nation's occupation tax to track the server configured maximum.
+  * `/n set occupationtax <rate>` - As a king, set your nation's occupation tax-rate. Generally you don't need to run this command, as your nation will automatically use the highest rate. Once you run this command, your nation's rate will no longer track the server configured maximum.
+  * `/n set occupationtax max` - As a king, set your nation's occupation tax to track the server configured maximum.
 * ☮️ Make Town Peaceful:
-  * /swa town togglepeacefulness - As a mayor, declare your town to be peaceful. The peaceful state will be confirmed in 7 days (2 if the town is new).
-Advantages:
-Town becomes immune to siege attack.
-Town gets a public /t spawn.
-Disadvantages:
-Town cannot move homeblock.
-Residents cannot receive nation-military ranks.
-Town becomes vulnerable to being Subverted by nearby nations.
-How Subverting Works:
-The largest (by num-townblocks), non-sieged, non-peaceful, town within 1,200 blocks of your peaceful town is your Guardian Town
-Whichever nation owns that Guardian Town, can instantly subvert and capture your peaceful town, by placing a non-white banner on your town border.
+  * `/swa town togglepeacefulness` - As a mayor, declare your town to be peaceful. The peaceful state will be confirmed in 7 days (2 if the town is new).
+    * _Advantages_:
+      * Town becomes immune to siege attack.
+      * Town gets a public `/t spawn`.
+    * _Disadvantages_:
+      * Town cannot move homeblock.
+      * Residents cannot receive nation-military ranks.
+      * Town becomes vulnerable to being **Subverted** by nearby nations.
+    * _How Subverting Works_:
+      * The largest (by num-townblocks), non-sieged, non-peaceful, town within 1,200 blocks of your peaceful town is your **Guardian Town**
+      * Whichever nation owns that Guardian Town, can instantly subvert and capture your peaceful town, by placing a non-white banner on your town border.
 * ☮️ Make Town Non-Peaceful:
-/t toggle neutral - As a mayor, declare your town to be Non-Peaceful. The Non-Peaceful state will be confirmed in 7 days (2 if the town is new).
+  * `/t toggle neutral` - As a mayor, declare your town to be Non-Peaceful. The Non-Peaceful state will be confirmed in 7 days (2 if the town is new).
 * 🔧 Configure Personal Preferences:
-/sw preference bossbar on|off - Toggle the bossbars on and off.
-/sw preference beacon on|off - Toggle the beacon beam on and off.
+  * `/sw preference bossbar on|off` - Toggle the bossbars on and off.
+  * `/sw preference beacon on|off` - Toggle the beacon beam on and off.
 
 
 
