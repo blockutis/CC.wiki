@@ -46,7 +46,7 @@ Nomads are simply players who are not part of any town. They are landless but ca
 []()Residents
 -------------
 
-Every person who joins the server can become a resident of a town. Residents have their own [command](https://github.com/TownyAdvanced/Towny/wiki/Towny-Commands) `/resident` which used by itself outputs a Resident Status Screen, displaying Money, Town, Plots owned and Friends. Residents can join towns or choose to start a town of their own. 
+Every person who joins the server can become a resident of a town. Residents have their own [command](https://github.com/blockutis/CC/wiki/Towny-Commands) `/resident` which used by itself outputs a Resident Status Screen, displaying Money, Town, Plots owned and Friends. Residents can join towns or choose to start a town of their own. 
 
 Residents who join towns can claim plots that the Mayor of the town has set for sale. When a resident owns 1 or more plots, they will see a new line on their Resident Screen, showing plots owned and a default perm line showing the [plot perms](#towny-plot-perms) given on all plots that resident owns, (which haven't had a custom plot line set.)
 
@@ -105,7 +105,7 @@ Nations can grant many perks to their towns which can increase as the nation pop
 []()Nation Leaders
 ---------
 
-Nation Leaders lead Nations and are the mayor of the capital city. Leaders have their permission nodes configurable via [TownyPerms](https://github.com/TownyAdvanced/Towny/wiki/Default-Townyperms.yml).yml. Leaders can decide which ranks their residents fall into, in their nation. This can be a Nation Assistant or any other custom ranks created by the server admin in the townyperms.yml file. Leaders can see the available ranks using `/nation ranklist` command. Players are ranked using `/nation rank {add|remove} {playername} {rankname}`. A player can have more than one rank assigned, allowing admins to create diverse nation-roles such as bankers, inviters for the leader to choose for their trusted residents. 
+Nation Leaders lead Nations and are the mayor of the capital city. Leaders have their permission nodes configurable via TownyPerms.yml. Leaders can decide which ranks their residents fall into, in their nation. This can be a Nation Assistant or any other custom ranks created by the server admin in the townyperms.yml file. Leaders can see the available ranks using `/nation ranklist` command. Players are ranked using `/nation rank {add|remove} {playername} {rankname}`. A player can have more than one rank assigned, allowing admins to create diverse nation-roles such as bankers, inviters for the leader to choose for their trusted residents. 
 
 Leaders have the ability to set titles (prefixes) and surnames (postfixes) to the residents of the towns they have in their nation. This is done with:
 
@@ -148,8 +148,6 @@ When residents join towns they increase the number of townblocks accessible to t
 ---------------
 
 Towny provides a server admin a hands-off approach to block-protection. Block protection is broken down into plots of land, called townblocks, which by default are 16x16xN (where N is the full height of the world.) Think of them as cells on a uniform grid, all aligned and with no space in between each other, every one the same size. Townblocks are claimed by town mayors who can then sell/give individual plots to their town's residents.
-
-As of Towny 0.95.1.0 it is possible to store MetaData on a townblock, see [here](https://github.com/TownyAdvanced/Towny/wiki/Configuring-Metadata-in-Towns-and-Townblocks) for details.
 
 ### []()Town Block Size
 
@@ -454,17 +452,17 @@ The other groups are:
 -   **O**utsiders
     -   Players who are not part of your town or nation or nation's allies.
 
-[All commands are found on the Wiki's Commands page.](https://github.com/TownyAdvanced/Towny/wiki/Towny-Commands)
+[All commands are found on the Wiki's Commands page.](https://github.com/blockutis/CC/wiki/Towny-Commands)
 
 ### []()Setting perms in-game with commands
 <p><a href="https://www.youtube.com/watch?v=wvshFTv3l6A"><img alt="Click here for Major Graft's Plot Permission Video" src="https://img.youtube.com/vi/wvshFTv3l6A/0.jpg" align=right height="200"></a>
-Setting perms for your town's public land or your personal plots is easy! There are two distinct levels of protection provided by towns. First are the town blocks, protected because they are part of a town and not owned by anyone. When you enter one of these plots from the wilderness or an owned plot the notification will show "~ Unowned". Mayors are able to set the permission for unowned plots using the the `/town set perm` command. A full list of commands is on the [commands](https://github.com/TownyAdvanced/Towny/wiki/Towny-Commands) page, here are some examples:
+Setting perms for your town's public land or your personal plots is easy! There are two distinct levels of protection provided by towns. First are the town blocks, protected because they are part of a town and not owned by anyone. When you enter one of these plots from the wilderness or an owned plot the notification will show "~ Unowned". Mayors are able to set the permission for unowned plots using the the `/town set perm` command. A full list of commands is on the [commands](https://github.com/blockutis/CC/wiki/Towny-Commands) page, here are some examples:
 
 -   `/town set perm {on/off}` - This turns on or off all permissions for all perm-types and all perm-groups.
 -   `/town set perm ally {on/off}` - This turns on or off all perm-types and for the town's allies (Nations to which their nation is allied with.)
 -   `/town set perm resident build {on/off}` - This turns on or off all permissions for building done by residents of the town.
 
-Second are the town blocks owned personally by a resident of a town. A resident is able to set the permission for unowned plots using the the `/resident set perm` command. A full list of commands is on the [commands](https://github.com/TownyAdvanced/Towny/wiki/Towny-Commands) page, here are some examples:
+Second are the town blocks owned personally by a resident of a town. A resident is able to set the permission for unowned plots using the the `/resident set perm` command. A full list of commands is on the [commands](https://github.com/blockutis/CC/wiki/Towny-Commands) page, here are some examples:
 
 -   `/resident set perm {on/off}` - This turns on or off all permissions for all perm-types and all perm-groups.
 -   `/resident set perm friend {on/off}` - This turns on or off all permissions for the resident's friend list.
@@ -704,7 +702,7 @@ While ruined a town is subject to the following:
   - The town's residents will not be able to execute most /town commands and no /plot commands,
     - /town, /town reclaim|list|leave are allowed.
 
-Town ruining is a useful method of preventing conquered towns from escaping their Nation by deleting their town and immediately and reclaiming their land under a new town. Town ruining was originally developed by Goosius for [SiegeWar](https://github.com/TownyAdvanced/SiegeWar).
+Town ruining is a useful method of preventing conquered towns from escaping their Nation by deleting their town and immediately and reclaiming their land under a new town. Town ruining was originally developed by Goosius for [SiegeWar](https://github.com/blockutis/CC/wiki/SiegeWar).
 
 As of Towny 0.99.1.0 you can cause the town's remaining bank balance to be sent to the nation bank. This is disabled by default but can be enabled in the config.yml at `town_ruining.town_ruins.town_bank_is_sent_to_nation`.
 
