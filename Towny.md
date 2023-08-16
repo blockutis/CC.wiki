@@ -796,11 +796,10 @@ Town reclamation can be limited to only be allowed after an amount of time has p
 
 CladeCraft uses Siegewar for Towny War: [SiegeWar](https://github.com/blockutis/CC/wiki/SiegeWar)
 
-
 ------------------------------------------------------------------------
 
-Message spam control is set at spam_time: 0.5 The channel_formats section determines what each chat channel will look like. The tag_formats section determines what the tags will appear as. The colour section determines colours applied with {townycolor} for mayors, nation leaders and residents. The modify_chat section is where you can disable all chat additions from Towny. You can also set per_world to true if you'd like to use the worlds: section to change chat lines' channels on a per-world basis.
-
+[]()Chat
+=============
 []()Chat Channels
 -----------------
 
