@@ -1,4 +1,4 @@
-Use this page to learn how Towny works, how various settings affect the game play, what you can do to customize Towny to your liking.
+Use this page to learn how Towny works!
 
 -   [The Hierarchy](#the-hierarchy)
     -   [Nomads](#nomads)
@@ -29,22 +29,9 @@ Use this page to learn how Towny works, how various settings affect the game pla
 -   [Town Ruins](#town-ruins)
 -   [Towny War](#towny-war)
 -   [Chat](#chat)
-    -   [PlaceholderAPI Support](#placeholderapi-support)
-    -   [Townychat.jar](#townychatjar)
-    -   [Chatconfig.yml](#chatconfigyml)
     -   [Chat Channels](#chat_channels)
     -   [Nation Leaders' minions' prefixes and suffixes](#nation-leaders-minions-prefixes-and-suffixes)
-    -   [Spying on chat channels](#spying-on-chat-channels)
--   [Multiworld](#multiworld)
-    -   [World Toggles](#world-toggles)
 -   [Permission Nodes](#permission-nodes)
-    -   [Configuring Townyperms.yml and the Roles of the Ranks Within](#configuring-townypermsyml-and-the-roles-of-the-ranks-within)
--   [Multi Language](#multi-language)
--   [Towny Regex Settings](#towny-regex-settings)
--   [Towny's Database](#townys-database)
-    -   [Configuring SQL](#configuring-sql)
-    -   [Converting Flatfile to SQL](#converting-flatfile-to-sql)
-    -   [Converting SQL to Flatfile](#converting-sql-to-flatfile)
 
 ------------------------------------------------------------------------
 
