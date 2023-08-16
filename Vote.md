@@ -1,5 +1,4 @@
 # Vote Links:
-## **ALL VOTE LINKS FOR CLADECRAFT**
 ## **Voting gets you Vote points, which you can spend on Lootcrates in-game!**
 
 * **1** [PlanetMinecraft](https://www.planetminecraft.com/server/cladecraft/vote/)
