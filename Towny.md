@@ -29,7 +29,7 @@ Use this page to learn how Towny works!
 -   [Town Ruins](#town-ruins)
 -   [Towny War](#towny-war)
 -   [Chat](#chat)
-    -   [Chat Channels](#chat_channels)
+    -   [Chat Channels](#chat-channels)
     -   [Nation Leaders' minions' prefixes and suffixes](#nation-leaders-minions-prefixes-and-suffixes)
 -   [Permission Nodes](#permission-nodes)
 
