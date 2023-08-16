@@ -3,7 +3,7 @@
 * 🔥 _SiegeWar_ adds a war system to _Towny_.
 * ⚔️ In _SiegeWar_, wars are decided by **Sieges**:
   * Each siege is a "King Of The Hill" battle, which takes place on the border of a town.
-  * Each siege has a maximum 7 hours of fight time, spread over the course of a weekend.
+  * Each siege has a maximum 7 hours of fight time, spread over multiple days.
 * 🤼 Each siege has 2 opposing teams:
   * **Attackers**: An attacking nation + its allies.
   * **Defenders**: A defending town + its nation + its allies.
@@ -25,14 +25,12 @@
 * 💰 The nation deposits $20/plot into a **War Chest**:
   * This money will be automatically recovered later, by the eventual winner of the siege.
 ## 🧱 Prepare for Battle
-* 🎪 On Friday, prepare your army and your allies (if you have any) for battle!
-* ⌚ On Saturday, wait for a **Battle Session** to begin:
+* 🎪 Prepare your army and your allies (if you have any) for battle!
+* ⌚ Wait for a **Battle Session** to begin:
   * Each siege has a maximum duration of 7 Battle Sessions.
-  * There are 7 battle sessions spread over the course of each weekend.
+  * There are 7 battle sessions spread over multiple days.
   * Each battle session lasts 1 hour.
-* 🍏 During each battle sessions, temporary chat restrictions are activated to reduce toxicity:
-  * General Chat, /lc, and /tell are disabled during the Battle Session (and for 10 minutes after).
-  * /tc, /nc, /ac are not affected, so that players can continue to chat with their battlefield team-mates.
+  * To find out when the next battle session will occur, do </sw nextsession>
 * ☢️ During each Battle Session, PVP protections are disabled in a 300 block radius around the Siege Banner (the **Siege Zone**).
 ## ⚔️ Fight !
 * ⏩ Spawn to the Siege:
@@ -47,7 +45,6 @@
   * If a team steals battle control from the enemy team, this is a **Banner Control Reversal**. The reversing team get an x3 boost to their timed-point-generation rate.
 * 💯 Kill Enemy Players:
   * As a soldier in the Siege-Zone, kill an enemy Official Siege Participant of military rank, for a reward of 150 Battle Points.
-  * When a player dies in a SiegeZone, their equipment does not drop, but degrades by 5%.
 * 🦍 Win Battle:
   * When the Battle Session ends:
     * The team with the best Battle Points score is declared the battle-winner.
@@ -100,8 +97,7 @@
 ## 🎁 Plunder & Invade
 * 💰 Plunder Town:
   * As king/general whose nation has won a siege, place a chest in the wilderness near the town.
-  * This action will rob the town of $40/plot, and deposit it in the nation bank.
-  * A plundered town cannot fall due to the money loss _(it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment)_.
+  * This action will rob the town of $500/plot, and deposit it in the nation bank.
 * 🚩 Capture Town:
   * As king/general whose nation has won a siege, place a non-white banner in the wilderness near the town:
     * This action will capture the town, adding it to the victories nation.
@@ -118,8 +114,9 @@
   * If the town loses the Revolt Siege, the occupier can re-invade, and plunder.
 ## ⌨️ Player Commands
 * 🛡️ Assign Military Ranks:
-  * Town - `/t rank add [player name] [rank]` - As a mayor, assign Guard ranks.
-  * Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, * ⏩ Spawn to Siege
+  * Town - `/t rank add [player name] [rank]` - As a mayor, assign ranks.
+  * Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`
+* ⏩ Spawn to Siege
   * `/sw spawn <besieged town>` - Spawn to a siege.
 * ℹ️ View Information:
   * Siege - `/sw hud [town name]` - Toggle a HUD on/off, to monitor the progress of a particular siege.
@@ -133,7 +130,7 @@
   * `/n set occupationtax <rate>` - As a king, set your nation's occupation tax-rate. Generally you don't need to run this command, as your nation will automatically use the highest rate. Once you run this command, your nation's rate will no longer track the server configured maximum.
   * `/n set occupationtax max` - As a king, set your nation's occupation tax to track the server configured maximum.
 * ☮️ Make Town Peaceful:
-  * `/swa town togglepeacefulness` - As a mayor, declare your town to be peaceful. The peaceful state will be confirmed in 7 days (2 if the town is new).
+  * `/sw town togglepeacefulness` - As a mayor, declare your town to be peaceful. The peaceful state will be confirmed in 7 days (2 if the town is new).
     * _Advantages_:
       * Town becomes immune to siege attack.
       * Town gets a public `/t spawn`.
