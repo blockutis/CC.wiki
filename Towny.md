@@ -640,23 +640,7 @@ As of 0.97.3.0 Towny can provide a period of invulnerability from PVP combat whe
 
 Towny affects PVP combat, deciding who can be damaged where and by whom.
 
-Plots, Towns and Worlds all have PVP settings, here is how they work.
-
-### []()World PVP Settings
-
-World settings for PVP are controlled using in-game commands
-
-<blockquote>
-
--   `/townyworld toggle pvp`
-    -   This command disables and enables PVP world-wide. If you type `/tw` you will see will see a red {PVP} next to the name of the world at the top of the output. If PVP is off in the world, no pvp combat can occur, even in Arena plots.
--   `/townyworld toggle forcepvp`
-    -   This command forces pvp on world-wide, disregarding any plot or town pvp settings. Friendly-fire is still obeyed.
-    -   As of Towny 0.93.0.0 there is a new [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) option at `global_town_settings.homeblocks_prevent_forcepvp` which can be enabled to stop forcepvp from affecting town homeblocks.
-    -   There is a way to override forcing pvp on in towns. Using `/ta town {townname} toggle forcepvp` you can override the forcepvp setting. This is useful for forcing pvp on worldwide but leaving it off in a spawn-town.
--   `/townyworld toggle friendlyfire`
-    -   This command toggles friendly fire on and off per-world. By default Towny disables friendly-fire between townmembers, nationmembers and residents whose nation considers the attacker's nations an ally.
-</blockquote>
+Plots and Towns have PVP settings, here is how they work.
 
 ### []()Town PVP Settings
 
@@ -677,14 +661,10 @@ Plots can have their pvp status controlled individually with this in-game comman
 []()Money
 =========
 
-If you do not want Towny to have anything to do with money you can set `using_economy: false` in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) and no taxes/upkeep will occur, and no claiming or town/nation creation will cost money.
-
 []()Taxes and Upkeep
 --------------------
 
-Taxes and Upkeep are two separate functions with to different results. `using_economy: true` must be set in [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) in order for Taxes and Upkeep to be applied. Taxes and Upkeep are charged at the same time, each 'Towny Day' or each time an admin uses the `/townyadmin newday` command. The time of a 'Towny Day' can be set in [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `day_interval: 1d` and by default is 24 real-life hours. Any one can check how long until the next day starts by using `/towny time`.
-
-The [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) has an entry to turn taxation and upkeep on or off at `daily_taxes: true`.
+Taxes and Upkeep are two separate functions with two different results. In order for Taxes and Upkeep to be applied. Taxes and Upkeep are charged at the same time, each 'Towny Day'. The time of a 'Towny Day' is 24 real-life hours. Anyone can check how long until the next day starts by using `/towny time`.
 
 ### []()Taxes
 
@@ -770,9 +750,9 @@ Towns and Nations both have banks, to which any resident can deposit money but o
 -   Admins can set a cap on a town/nation banks at `town_bank_cap` and `nation_bank_cap` in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml).
 -   Admins can use '/ta toggle withdraw' to prevent mayors and nation leaders from removing money from their bank.
 
-As of Towny 0.82.0.0 and on-wards the cap on banks is a hard cap and does not allow any money to be added to the town/nation banks if it would put the bank over the limit. This does not remove money from town/nation banks which are already over the limit.
+The cap on banks is a hard cap and does not allow any money to be added to the town/nation banks if it would put the bank over the limit. This does not remove money from town/nation banks which are already over the limit.
 
-As of Towny 0.96.6.0 there are bank history commands which open book GUIs showing transactions made to and from the town and nation banks:
+There are bank history commands which open book GUIs showing transactions made to and from the town and nation banks:
 ```
   - /town bankhistory {pages}
   - /nation bankhistory {pages}
@@ -780,14 +760,12 @@ As of Towny 0.96.6.0 there are bank history commands which open book GUIs showin
   - /ta nation {nationname} bankhistory {pages}
 ```
 
-As of Towny 0.98.5.0 the ability to use `/t deposit {$} {townname}` to deposit into other towns has been added. This requires the server admin to give the permission node `towny.command.town.deposit.othertown` in the townyperms.yml file, this permission node is not given by default.
-
-Admins can deposit/withdraw from town banks using `/ta town {townname} deposit|withdraw {$}` and from nation banks using `/ta nation {nationname} deposit|withdraw {$}`.
+Players can deposit money to other town banks using `/t deposit {$} {townname}`.
 
 []()Town Bankruptcy
 -------------------
 
-As of Towny 0.96.3.0, Towny has an optional bankruptcy feature which can be enabled in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) by setting `economy.bankruptcy.enabled: true`. When enabled a town can have their bank go into a negative balance via paying upkeep and/or paying their nation's tax. 
+Towny has an optional bankruptcy feature which can be enabled in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) by setting `economy.bankruptcy.enabled: true`. When enabled a town can have their bank go into a negative balance via paying upkeep and/or paying their nation's tax. 
 
 Towns that are bankrupt can use `/t deposit {amount}` to deposit money into the bank to pay back and remove the bankrupt status.
 
@@ -798,18 +776,12 @@ While bankrupt:
  - Towns cannot have anything built in their land.
 
 ### Debt Caps
-How far a town can go into debt is up to the admin's discretion, but by default Towny will use the following formula to determine how much a town's debt-cap will be:
+How far a town can go into debt. 
+By default Towny will use the following formula to determine how much a town's debt-cap will be:
 
 `(Town Cost) + ((TownBlocks - 1)* Townblock Claim Cost) + (Outposts * (Outpost Cost - Townblock Claim Cost))`
 
 This roughly amounts to what the Town has had to spend to get to their current claims. The debt cap can be seen in the `/town` status screen.
-
-This can be overriden in multiple ways:
-1. `economy.bankruptcy.debt_cap.maximum` : When set to greater than 0.0, this will be used to determine every town''s maximum debt, overriding the above calculation if the calculation would be larger than the set maximum.
-
-2. `economy.bankruptcy.debt_cap.override` : When set to greater than 0.0, this setting will override all other debt calculations and maximums, making all towns have the same debt cap.
-
-3. `economy.bankruptcy.debt_cap.debt_cap_uses_town_levels: true` : When true the debt_cap.override price will be multiplied by the debtCapModifier in the [town_level section](#configuring-town_level-and-nation_level) of the config. (Ex: debtCapModifier of 3.0 and debt_cap.override of 1000.0 would set a debtcap of 3.0 x 1000 = 3000.)
 
 <strong>Alternatively there is a second way that debt caps can be calculated, as of Towny 0.99.3.0:</strong>
 - In the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) is a `debt_cap_uses_fixed_days` setting, that when set to true will cause a town to have a debt cap of exactly their daily upkeep cost multiplied by the `economy.bankruptcy.debt_cap.allowed_days` value, (default 7 days.)
@@ -851,144 +823,32 @@ Town reclamation can be limited to only be allowed after an amount of time has p
 []()Towny War
 =============
 
-There are a number of war systems available as add-ons to Towny, check them out at the [War Hub.](https://townyadvanced.github.io/wars.html)
+CladeCraft uses Siegewar for Towny War: [SiegeWar](https://github.com/blockutis/CC/wiki/SiegeWar)
 
 
 ------------------------------------------------------------------------
-
-[]()Chat
-========
-
-[]()PlaceHolderAPI Support
---------------------------
-
-PlaceholderAPI placeholders that Towny provides are link on [this wiki page](https://github.com/TownyAdvanced/Towny/wiki/Placeholders).
-
-
-[]()Townychat.jar
------------------
-
-If you want Towny’s variables in chat, or the town/nation channels, you must download and install TownyChat.jar.
-
-### []()Using TownyChat with Other Chat Plugins
-
-To use Towny and another Chat plugin follow these instructions:
-
--   Go into the Towny [ChatConfig](https://github.com/TownyAdvanced/Towny/wiki/Default-ChatConfig.yml).yml and locate: `modify_chat.enable:` and be sure to set it to false like this: `modify_chat.enable: 'false'`
--   This will make it so that any GLOBAL type channel in the channels.yml is not modified by Towny, leaving it up to another chat plugin to modify its appearance.
-
-### []()Using TownyChat Without Another Chat Plugin
-
-To use Towny as your sole chat plugin follow these instructions:
-
--   Go into the Towny [ChatConfig](https://github.com/TownyAdvanced/Towny/wiki/Default-ChatConfig.yml).yml and locate: `modify_chat.enable:` and be sure to set it to true like this: `modify_chat.enable: 'true'`
--   Configure the chat lines using the information found in the section below.
-
-[]()Chatconfig.yml
-------------------
-
-The first config file for Towny's chat is the [ChatConfig](https://github.com/TownyAdvanced/Towny/wiki/Default-ChatConfig.yml).yml found in the \plugins\towny\settings\ folder.
-
-### []()Towny chat formats
-
-These are the pieces which can be used to make the Channel_format lines.
-
-```
-  {worldname} - Displays the world the player is currently in.
-  
-  {town} - Displays town name if a member of a town.
-  {townformatted} - Displays town name (if a member of a town) using tag_format.town.
-  {towntag} - Displays the formated town tag (if a member of a town) using modify_chat.tag_format.town.
-  {towntagoverride} - Displays the formated town tag (if a member of a town and present) or falls back to the full name (using modify_chat.tag_format.town).
-   
-  {nation} - Displays nation name if a member of a nation.
-  {nationformatted} - Displays nation name (if a member of a nation) using tag_format.town.
-  {nationtag} - Displays the formated nation tag (if a member of a nation) using modify_chat.tag_format.nation.
-  {nationtagoverride} - Displays the formated nation tag (if a member of a nation and present) or falls back to the full name (using modify_chat.tag_format.nation).
-   
-  {townytag} - Displays the formated town/nation tag as specified in modify_chat.tag_format.both.
-  {townyformatted} - Displays the formated full town/nation names as specified in modify_chat.tag_format.both.
-  {townytagoverride} - Displays the formated town/nation tag (if present) or falls back to the full names (using modify_chat.tag_format.both).
-   
-  {title} - Towny resident Title
-  {surname} - Towny resident surname
-  {townynameprefix} - Towny name prefix taken from the townLevel/nationLevels
-  {townynamepostfix} - Towny name postfix taken from the townLevel/nationLevels.
-  {townyprefix} - Towny resident title, or townynameprefix if no title exists
-  {townypostfix} - Towny resident surname, or townynamepostfix if no surname exists
-   
-  {townycolor} - Towny name colour for nation leader/mayor/resident
-  {group} - Players group name pulled from your permissions plugin
-  {permprefix} - Permission group prefix
-  {permsuffix} - Permission group suffix.
-  {permuserprefix} - Permission group prefix
-  {permusersuffix} - Permission group suffix.
-   
-  {playername} - Default player name.
-  {modplayername} - Modified player name (use if Towny is over writing some other plugins changes).
-  {msg} - The message sent.
-
-  {channelTag} - Defined in the channels entry in Channels.yml
-  {msgcolour} - Defined in the channels entry in Channels.yml
-```
 
 Message spam control is set at spam_time: 0.5 The channel_formats section determines what each chat channel will look like. The tag_formats section determines what the tags will appear as. The colour section determines colours applied with {townycolor} for mayors, nation leaders and residents. The modify_chat section is where you can disable all chat additions from Towny. You can also set per_world to true if you'd like to use the worlds: section to change chat lines' channels on a per-world basis.
 
 []()Chat Channels
 -----------------
 
-Chat Channels are set in Channels.yml found at \plugins\towny\settings\Channels.yml There are six chat channels by default in Towny, although an admin can create as many chat channels as they'd like in Channels.yml. Channels.yml allows you to set commands for joining and using each channel:
-
+There are five chat channels in Towny.
+Chat commands:
+-   /chat (channel)
+    - Change your chat channel
 -   /g
-    -   Put in from of text to speak in general/global chat, or without text afterwards to enter the channel.
+    -   Put in front of text to speak in general/global chat, or without text afterwards to enter the channel.
 -   /l or /lc
-    -   Put in from of text to speak in local chat, or without text afterwards to enter the channel.
+    -   Put in front of text to speak in local chat, or without text afterwards to enter the channel.
 -   /tc
-    -   Put in from of text to speak with members of your town only, or without text afterwards to enter the channel.
+    -   Put in front of text to speak with members of your town only, or without text afterwards to enter the channel.
 -   /nc
-    -   Put in from of text to speak with members of your nation only, or without text afterwards to enter the channel.
+    -   Put in front of text to speak with members of your nation only, or without text afterwards to enter the channel.
 -   /ac
-    -   Put in from of text to speak with all members of your nation as well as any member of a nation you are allied with, or without text afterwards to enter the channel.
--   /a or /admin
-    -   Put in from of text to speak in adminchat, or without text afterwards to enter the channel.
--   /m or /mod
-    -   Put in from of text to speak in modchat, or without text afterwards to enter the channel.
+    -   Put in front of text to speak with all members of your nation as well as any member of a nation you are allied with, or without text afterwards to enter the channel.
 
-The tags for each channel can be set, these are used in the [ChatConfig](https://github.com/TownyAdvanced/Towny/wiki/Default-ChatConfig.yml).yml for {channelTag}. Permission nodes for each channel can be set. Ranges for each channel can be set:
-
--   -1 = no limits
--   0 = same world only
--   any positive value = limited range in the same world.
-
-### []()Putting players into channels on join
-
-Using the info|option|meta nodes provided by GroupManger, PEX and bPermissions it is possible to put users into chat channels upon joining the server. In the same section as prefix: and suffix: add a node towny_default_modes: '' Possible channels are general, town, nation, admin, mod and local. Example in group manager:
-
-```
-                groups:
-                  Default:
-                    default: true
-                    permissions:
-                    - general.spawn
-                    inheritance: []
-                    info:
-                      prefix: ''
-                      build: true
-                      suffix: ''
-                      towny_maxplots: 1
-                      towny_default_modes: 'local'
-                  Admins:
-                    default: false
-                    permissions:
-                    - '*'
-                    inheritance:
-                    info:
-                      prefix: ''
-                      build: true
-                      suffix: ''
-                      towny_maxplots: -1  
-                      towny_default_modes: 'admin'
-```
+Every time you join the server, your chat channel will be set back to general.
 
 []()Nation Leaders' minions' prefixes and suffixes
 -----------------------------------------
@@ -1001,61 +861,14 @@ Leaders of nations can use two commands to change the displayed chat names of th
     -   Adds a suffix to the player.
 -   A title/surname given to a mayor will override the MayorPrefix/MayorPostfix set in the townLevels of the config. He will still retain the colouring set on mayor names (default is light blue.)
 
-[]()Spying on chat channels
----------------------------
-
-Admins can spy on all chat channels by using the command `/towny spy` or `/res set mode spy`. Any player can be given the ability to spy by being given the permission node towny.chat.spy
-
 ------------------------------------------------------------------------
 
-[]()Multiworld
+[]()Permissions
 ==============
 
-Towny has mutliworld support. Each world has a datafile located at \plugins\towny\data\worlds\worldname.txt and each world is listed in \towny\data\worlds.txt.
+Permissions are given out based on a player's ranks in a town or nation.
 
-[]()World Toggles
------------------
-
-Towny can be turned off in a world in-game. While standing in a world type `/townyworld toggle usingtowny`. Other toggles:
-
--   usingtowny - Turns towny off in a world.
--   claimable - Whether townblocks can be claimed by mayors in this world.
--   pvp - Whether PVP is on in the world.
--   forcepvp - Used to force pvp on in towns.
--   friendlyfire - Used to turn friendlyfire on or off.
--   explosion - Used to toggle explosions off/on in the wilderness.
--   forceexplsion - Used to force explosions on in towns.
--   fire - Used to toggle fire off/on in the wilderness.
--   forcefire - Used to force firespread on in towns.
--   townmobs - Used to turn off mobremoval in all towns. Restricted mobs are listed in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `town_mob_removal_entities`.
--   worldmobs - Toggles mobremoval over the entire world. Restricted mobs are listed in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `world_mob_removal_entities`.
--   wildernessmobs - Toggles mobremoval in the wilderness. Restricted mobs are listed in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `wilderness_mob_removal_entities`.
-
--   revertunclaim - toggles the revert-on-unclaim setting for that world.
--   revertentityexpl - toggles the revert-on-explosion (caused by entity explosions) in the wilderness setting for that world.
--   revertblockexpl - toggles the revert-on-explosion (caused by block explosions) in the wilderness setting for that world.
--   plotcleardelete - toggles the ability of players to use `/plot clear` in plots they own.
--   unclaimblockdelete {on|off} - Turns on/off the delete-blocks-on-unclaim feature in the world.
--   warallowed - toggles whether event war is allowed in the world.
--   wildernessuse - toggles whether players can build/destroy/switch/itemuse in the wilderness.
-
-------------------------------------------------------------------------
-
-[]()Permission Nodes
-==============
-
-Towny has a permission plugin built-in, called TownyPerms. This system is configured in the `towny\settings\townyperms.yml` file. Permission nodes are given out based on a player's role.
-
-Towny will give out these permission nodes to all players based on their roles and ranks, **as long as they are in a world with Towny turned on.** 
-
-If you're going to have a resource world with no claims, instead of turning Towny off in the world (using `/tw toggle usingtowny`,) make the world unclaimable (using `/tw toggle claimable`.) This will ensure that player will still receive permissions from TownyPerms while being unable to claim land in your resource world(s).
-
-If you're curious about what permission nodes are part of TownyPerms you can check out the [Permission Nodes](https://github.com/TownyAdvanced/Towny/wiki/Towny-Permission-Nodes) wiki page.
-
-[]()Configuring Townyperms.yml and the Roles of the Ranks Within
-----------------------------------------------------------------
-
-This system pushes permissions directly to Bukkit and works along side all other perms plugins. It allows you to define sets of permissions based upon a players status (nomad/resident/mayor/king). You can also assign additional permissions based upon any assigned town/nation ranks (assistant/vip etc). This system is not limited to Towny permission nodes. You can assign any permissions for any plugins in its groups. This file allows admins to decide what each player-rank can do. Some ranks are assigned automatically:
+Some ranks are assigned automatically:
 
 -   Players without towns are Nomads.
 -   Players in towns are Residents.
@@ -1068,115 +881,7 @@ Some ranks are assigned by Mayors or Kings, and supplement the ranks the players
 -   Kings can make a resident a Nation Assistant.
 -   Mayors and kings can grant admin-created ranks, allowing for diverse customization.
     -   A player can attain many Supplemental ranks from their mayor or king, allowing for diverse nation/town-roles.
-    -   Examples of this would be town-builders, town-bankers, nation-bankers, town-inviters, etc.
 
 A resident of a town can see the ranks within their town using `/town ranklist`. A mayor can use `/town rank {add|remove} {playername} {rankname}` to give a player a new rank within their town. A king can use `/nation rank {add|remove} {playername} {rankname}` to give a player a new rank within their nation.
 
-As of Towny 0.97.1.0 admins are able to edit the townyperms.yml ingame using the `/ta townyperms` command. See `/ta townyperms ?` for commands and information.
-
-As of Towny 0.99.1.0 admins are able to assign priorities to Town and Nation ranks, allowing a prefix to be set for ranked players. The Town and Nation ranks in the townyperms.yml can now be assigned two permission nodes:
-- towny.rankpriority.#
-- towny.rankprefix.<somewordshere>
-
-Ex: Assistant rank can be given:
-- towny.rankpriority.100
-- towny.rankprefix.&a<Assistant>&r
-The Sheriff rank can be given:
-- towny.rankpriority.500
-- towny.rankprefix.&b<Sheriff>&r
-A player that has both the sheriff and assistant rank will show the assistant prefix using the below PAPI placeholder.
-
 ------------------------------------------------------------------------
-
-[]()Multi Language
-==============
-
-Towny has support multi-language support. Languages available [can be found on the Crowdin page for TownyAdvanced.](https://crowdin.com/project/townyadvanced) If you don't see your language available ask for it on the discord or in an issue ticket.
-
-Towny uses the Minecraft game client's locale to determine which language Towny's messages will appear in, as long as it is one of the languages on our Crowdin page. This means that player's determine which Language they see Towny's messages in. The player sets their Minecraft Language, in their Minecraft Settings, and Towny reads what locale the client wants to see Towny using.
-
-The server admin can select the default language in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml)'s `language:` setting. This is the language that most console messages will appear in, as well as the language for players whose language is not natively supported.
-
-Server admins can override the default language files in a number of ways:
-
-1. The `towny\settings\lang\override\` folder contains one file by default, the `global.yml`. This file can have any of the Towny language strings added to it, and it will override every language. This is very useful for changing the Towny prefix, or the colours of the status screens. 
-
-2. By moving files from the `towny\settings\lang\reference\` folder into the `towny\settings\lang\override\` folder an admin can override a single language at a time.
-
-Important: Making any changes to the files in the `towny\settings\lang\reference\` folder will have no effect in-game.
-
-
-------------------------------------------------------------------------
-
-[]()Towny Regex Settings
-=============
-
-Towny controls which characters are allowed to be used in town and nation names via the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) regex_settings.
-
-The default settings are:
-```
-  regex:
-    name_filter_regex: '[\\\/]'
-    name_check_regex: ^[\p{L}a-zA-Z0-9._\[\]-]*$
-    string_check_regex: ^[a-zA-Z0-9 \s._\[\]\#\?\!\@\$\%\^\&\*\-\,\*\(\)\{\}]*$
-    name_remove_regex: '[^\P{M}a-zA-Z0-9\&._\[\]-]'
-```
-and allows for [unicode](https://en.wikipedia.org/wiki/List_of_Unicode_characters) (non-English) characters to be used. 
-
-There are some servers whose economy plugins cannot use unicode characters, or some times the server host's operating system will not let you save to the flatfile database with unicode characters. Or the server admin just doesn't want to have unicode characters in their town and nation names. These servers should use these regex settings instead:
-```
-  regex:
-    name_filter_regex: '[\\\/]'
-    name_check_regex: ^[a-zA-Z0-9._\[\]-]*$
-    string_check_regex: ^[a-zA-Z0-9 \s._\[\]\#\?\!\@\$\%\^\&\*\-\,\*\(\)\{\}]*$
-    name_remove_regex: '[^a-zA-Z0-9\&._\[\]-]'
-```
-
-As of Towny 0.97.2.0, Towny will automatically rename towns and nations which have characters which are not allowed by the regex. This solves the issue of your operating system not supporting characters when the town and nation files are saved. The renamed towns and nations are given very generic names.
-
-------------------------------------------------------------------------
-
-[]()Towny's Database
-=================================
-
-As of Towny 0.80.0.0 admins can choose to use an SQL database instead of flatfile.
-
-[]()Configuring MySQL
--------------------
-
--   Open the \towny\settings\\database.yml.
--   Navigate to the sql: section.
--   Configure towny with your mysql database hostname/port/username and password.
--   Set the desired mysql flags in the flags section.
--   Save the config and read below for conversion instructions.
-
-
-
-[]()Converting Flatfile to SQL
-------------------------------
-
-1.  Stop your server.
-2.  Open the \towny\settings\\database.yml.
-3.  Find the `database_load`, make sure it's set to flatfile.
-4.  Find the `database_save`, set it to mysql.
-5.  Save the config and start your server.
-6.  While your server is running:
-    -   Set the `database_load` to mysql.
-    -   Type `/ta reload all` ingame.
-
-7.  Open the Towny\Data\ folder and remove all but the plot-block-data folder. This folder contains the plot-snapshots used in the revert-on-unclaim feature. If you do not use that feature you may delete the entire Towny\data\ folder.
-8.  It is important to note that Towny does not back up the sql database. It is up to you to do this.
-
-[]()Converting SQL to Flatfile
-------------------------------
-
-1.  Stop your server.
-2.  Open the \towny\settings\\database.yml.
-3.  Find the `database_load`, make sure it's set to mysql.
-4.  Find the `database_save`, set it to flatfile
-5.  Save the config and start your server.
-6.  While your server is running:
-    -   Set the `database_load` to flatfile
-    -   Type `/ta reload all` ingame.
-
-
