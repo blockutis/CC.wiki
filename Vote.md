@@ -10,8 +10,6 @@
 ## **7 -** [Minecraft-server.net](https://minecraft-server.net/vote/CladeCraft/)
 ## **8 -** [Minecraft.buzz](https://minecraft.buzz/vote/7031)
 
-***
-
 ## Extra Links:
 ## **9 -** [Minecraftservers.biz](https://minecraftservers.biz/servers/150337/#vote_now)
 ## **10 -** [MinecraftList](https://minecraftlist.org/vote/23894)
