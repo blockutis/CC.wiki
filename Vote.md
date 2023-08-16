@@ -12,7 +12,7 @@
 
 ***
 
-** Extra Links:
+## Extra Links:
 ## **9 -** [Minecraftservers.biz](https://minecraftservers.biz/servers/150337/#vote_now)
 ## **10 -** [MinecraftList](https://minecraftlist.org/vote/23894)
 ## **11 -** [Minecraft Survival Servers](https://minecraftsurvivalservers.com/vote/137)
