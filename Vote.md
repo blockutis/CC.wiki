@@ -1,5 +1,5 @@
 # Vote Links:
-## **Voting gets you Vote points, which you can spend on Lootcrates in-game!**
+## Voting gets you Vote points, which you can spend on Lootcrates in-game!
 
 ## **1 -** [PlanetMinecraft](https://www.planetminecraft.com/server/cladecraft/vote/)
 ## **2 -** [TopMinecraftServers](https://topminecraftservers.org/server/18927)
@@ -12,7 +12,7 @@
 
 ***
 
-**Extra Links:**
+** Extra Links:
 ## **9 -** [Minecraftservers.biz](https://minecraftservers.biz/servers/150337/#vote_now)
 ## **10 -** [MinecraftList](https://minecraftlist.org/vote/23894)
 ## **11 -** [Minecraft Survival Servers](https://minecraftsurvivalservers.com/vote/137)
