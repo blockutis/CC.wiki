@@ -17,7 +17,6 @@ Use this page to learn how Towny works, how various settings affect the game pla
     -   [Plot Types](#plot-types)
     -   [Outposts](#outposts)
     -   [Buying and Selling Land](#buying-and-selling-land)
-    -   [Preventing areas from being claimed](#preventing-areas-from-being-claimed)
     -   [Using the Maps](#using-the-maps)
     -   [Plot Regeneration & Unclaimed Plots](#plot-regeneration--unclaimed-plots)
 -   [How Towny Lets Players Protect Their Blocks](#how-towny-lets-players-protect-their-blocks)
@@ -427,18 +426,6 @@ Land is sold by Mayors to Residents that are a part of their town. `using_econom
 </blockquote>
 To put a plot up for sale a mayor, while standing in the plot, type `/plot forsale {optional cost}`. The resident would then type `/plot claim` (while standing in the plot,) to buy it.
 
-[]()Preventing areas from being claimed
-------------------
-
-There are three ways to prevent people from claiming land.
-
-1. The first is to make an entire world unable to be claimed: while in the world use `/tw toggle claimable`. This will prevent anyone from making a town and claiming land (including outposts.)
-
-2. The second method is to make your own town at the location, no one can claim something that has already been claimed:
-    >If you already have a town use `/ta set mayor TOWNNAME npc`. Then use `/t leave`. Then start your town at the location you don't want to have claimed. If you need more townblocks, as an admin you can use `/ta town TOWNNAME toggle unlimitedclaims` to give your town more townblocks to claim with. When you're finished claiming simply use `/ta set mayor TOWNNAME npc` and then `/t leave`. Your newly-made NPC town will not have to pay any upkeep and will be a permanent town on your server. To rejoin your previous town use `/ta town TOWNNAME add YOURNAME` and then `/ta set mayor YOURTOWN YOURNAME`.
-
-3. The third method is to use [WorldGuard-Towny](https://github.com/TownyAdvanced/WorldGuard-Towny). When this plugin is installed on your server, any WorldGuard region which [has had the town-creation flag added to it](https://github.com/TownyAdvanced/WorldGuard-Towny/wiki/Preventing-Town-creation-in-a-region-via-Region-Flag) will not allow for any Towny claim to be made.
-
 []()Using the Maps
 ------------------
 
@@ -449,43 +436,6 @@ The map in towny displays the grid system of plots. The map can be viewed once u
 A larger version of the map can be seen using `/towny map big`.
 
 A hud version of the map can be seen using `/towny map hud`.
-
-[]()Plot Regeneration & Unclaimed Plots
----------------------------------------
-
-There are 4 options for affecting townblocks/plots.
-
-### []()Reverting unclaimed townblocks to their original state on unclaim
-
-When a town plot is unclaimed (by a player using `/t unclaim` or through upkeep) it will slowly begin to revert to a pre-town state. Blocks will slowly change back to a snapshot taken of the plot when it was first claimed. A townblock must revert completely before the snapshot of the townblock is removed. If townblock is reclaimed mid-revert, a new snapshot is not taken and if the townblock is unclaimed again it will revert to the original snapshot.
-
->-   Disabling this feature is done in the towny\data\worlds\worldname.txt @ `usingPlotManagementRevert=false`,
->-   or by using `/tw toggle revertunclaim` while standing in the world you want to toggle it in.
->-   Disabling this feature for new worlds is done in the config at `new_world_settings.plot_management.revert_on_unclaim.enabled`.
-
-You can configure certain block types you don't want restored to prevent players exploiting regen for diamond ores.
-
->-   Block types to not restore are configured in `plotManagementIgnoreIds` in the world's txt file towny\data\worlds\worldname.txt.
->-   Defaults for new worlds are set in the config at `new_world_settings.plot_management.revert_on_unclaim.block_ignore`
-
-Alternatively, you can use a whitelist to only restore blocks on the list:
-
->-   The whitelist is set in the world's revertOnUnclaimWhitelistMaterials="" line.
->    - When this is empty the whitelist does not function and the plotManagementIgnoreIds list is used instead.
->-   Defaults for new worlds are set in the config at `new_world_settings.plot_management.revert_on_unclaim.block_whitelist`.
->-   This list is useful for when you want only 'natural' blocks to regenerate like stone, grass, trees, etc., useful when you allow players to build/destroy in the wilderness.
-
-### []()Deleting pre-defined blocks on unclaim
-
-When a town plot is unclaimed (by a player using `/t unclaim` or through upkeep) block materials matching a list will be deleted within that townblock. This can be useful for deleting all signs within a townblock, ensuring any chests locked with Lockette or Deadbolt signs are unlocked.
-
->-   Disabling this feature is done in the towny\data\worlds\worldname.txt @ `usingPlotManagementdelete=false`
->-   Disabling this feature for new worlds is done in the config at `new_world_settings.plot_management.block_delete.enabled`
-
-You can configure the list of Material names to be removed on a per-world basis.
-
->-   The materials listed in the towny\data\worlds\worldname.txt @ `plotManagementDeleteIds=` will be removed from the townblock.
->-   Defaults for new worlds are set in the config at `new_world_settings.plot_management.block_delete.unclaim_delete`
 
 ### []()Plot-Owners' and Mayors' `/plot clear` command
 
@@ -505,37 +455,8 @@ As of Towny 0.79.1.0, players can use this command within plots they personally 
 
 ### []()Wilderness Regeneration
 
-The wilderness explosion regeneration has two settings:
-
 #### Entity Explosions
-This feature regenerates explosions made by entities, such as TNT, Creepers, WitherSkulls, EnderDragons and others (it is a configurable list.) These settings are copied to the individual world files, so you must make changes per world.
-
->-   Disabling this feature for entity explosions is done in the in the towny\data\worlds\worldname.txt @ `usingPlotManagementWildRegen=true`
->-   or by using '/tw toggle revertentityexpl' while standing in the world you want to toggle it in.
->-   Disabling this feature for new worlds is done in the config at `new_world_settings.plot_management.wild_revert_on_mob_explosion.enabled`
->-   The list of entities whose explosions will revert is set in the towny\data\worlds\worldname.txt @ `PlotManagementWildRegenEntities`
->-   The default list applied to new worlds is set in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) @ `new_world_settings.plot_management.wild_revert_on_mob_explosion.entities`
-
-#### Block Explosions
-As of Towny 0.96.3.0 you can now specify a list of blocks whose explosions will be reverted (think: beds in the nether,) again per-world with the default for new worlds set in the config.
-
->-   Disabling this feature for block explosions is done in the in the towny\data\worlds\worldname.txt @ `usingPlotManagementWildRegenBlocks=true`
->-   or by using '/tw toggle revertblockexpl' while standing in the world you want to toggle it in.
->-   Disabling this feature for new worlds is done in the config at `new_world_settings.plot_management.wild_revert_on_mob_explosion.enabled`
->-   The list of blocks whose explosions will revert is set in the towny\data\worlds\worldname.txt @ `PlotManagementWildRegenBlocks` 
->-   The default list applied to new worlds is set in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) @ `new_world_settings.plot_management.wild_revert_on_block_explosion.blocks`
-
-Alternatively, you can use a whitelist to only restore blocks on the list:
-
->-   The whitelist is set in the world's PlotManagementWildRegenBlockWhitelist="" line.
->    - When this is empty the whitelist does not function and the PlotManagementWildRegenBlocks list is used instead.
->-   Defaults for new worlds are set in the config at `new_world_settings.plot_management.wild_revert_on_explosion_block_whitelist`.
-
-#### Explosion revert delay
-You can configure how quickly the blocks will regenerate, specifically how much time in between each block being reverted.
-
->-   The timer is changed in the towny\data\worlds\worldname.txt @ `usingPlotManagementWildRegenDelay=5`
->-   The default for new worlds is set in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `new_world_settings.plot_management.wild_revert_on_mob_explosion.delay`
+This feature regenerates explosions made by entities, such as Creepers, Wither Skulls, Ender Dragons, and others.
 
 ------------------------------------------------------------------------
 
