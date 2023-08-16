@@ -153,7 +153,7 @@ As of Towny 0.95.1.0 it is possible to store MetaData on a townblock, see [here]
 
 ### []()Town Block Size
 
-You change the townblock size in [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `town_block_size: 16`. **Changing this value is suggested only when you first install Towny.** Doing so after entering data will shift things unwantedly. Using smaller value will allow higher precision, at the cost of more work setting up. Also, extremely small values will render the caching system used by Towny useless (it is not recommended to go below 4.) Each cell is (`town_block_size` x `town_block_size` x N) in size, with N being the full height of the world.
+You change the townblock size in config.yml at `town_block_size: 16`. **Changing this value is suggested only when you first install Towny.** Doing so after entering data will shift things unwantedly. Using smaller value will allow higher precision, at the cost of more work setting up. Also, extremely small values will render the caching system used by Towny useless (it is not recommended to go below 4.) Each cell is (`town_block_size` x `town_block_size` x N) in size, with N being the full height of the world.
 
 ### []()Claiming Townblocks
 
@@ -175,13 +175,13 @@ As of 0.95.0.0 you may set a refund amount for unclaiming townblocks at `economy
 
 As of 0.95.0.0 you may make the cost of claiming townblocks increase at `economy.new_expand.price_claim_townblock_increase`. When set to 1 this is deactivated. 1.3 means +30% to every bonus claim block cost. Cost increase can be seen in `/towny prices` output.
 
-As of 0.96.3.0 you can set the maximum price that the `economy.new_expand.price_claim_townblock_increase` can reach. This is set at `economy.new_expand.max_price_claim_townblock` in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml).
+As of 0.96.3.0 you can set the maximum price that the `economy.new_expand.price_claim_townblock_increase` can reach. This is set at `economy.new_expand.max_price_claim_townblock` in the config.yml.
 
-As of 0.99.0.0 you can force Towns to claim their land in different shapes. The `town.min_adjacent_blocks` found in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) sets a rule on how many adjacent townblocks must be next to a plot in order to be claimed by a town. By default this is set to -1 and is inactive but when set to 2 or 3 it can be used to prevent claiming in straight lines.
+As of 0.99.0.0 you can force Towns to claim their land in different shapes. The `town.min_adjacent_blocks` found in the config.yml sets a rule on how many adjacent townblocks must be next to a plot in order to be claimed by a town. By default this is set to -1 and is inactive but when set to 2 or 3 it can be used to prevent claiming in straight lines.
 
 ### []()Setting How Many Town Blocks A Town Receives
 
-You can change how many town blocks a town gets to claim. This is done in two places. Towny checks first in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at ` town_block_ratio: 8 ` and by default gives a town 8 townblocks per resident. You can override this by setting ` town_block_ratio: 0 ` and using the town_level section of the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) More information on the town_level line and how to configure it is [here.](#configuring-town_level-and-nation_level) The config setting `town.town_block_limit` determines the absolute maximum number of TownBlocks a Town can accrue, when the setting is larger than 0.
+You can change how many town blocks a town gets to claim. This is done in two places. Towny checks first in the config.yml at ` town_block_ratio: 8 ` and by default gives a town 8 townblocks per resident. You can override this by setting ` town_block_ratio: 0 ` and using the town_level section of the config.yml More information on the town_level line and how to configure it is [here.](#configuring-town_level-and-nation_level) The config setting `town.town_block_limit` determines the absolute maximum number of TownBlocks a Town can accrue, when the setting is larger than 0.
 
 As of Towny 0.98.0.0 it is possible for a town to receieve an unlimited amount of townblocks. This is done via the config, by setting the `town_block_ratio` to -1 (affecting all towns,) or via the `/ta town TOWNNAME toggle unlimitedclaims` command (affecting just one town.)
 
@@ -189,18 +189,18 @@ As of Towny 0.98.0.0 it is possible for a town to receieve an unlimited amount o
 
 Normally Towny limits a town's townblocks to a number based on resident count or town_level. Towny allows towns to purchase additional townblocks that the town can then claim, using `/town buy bonus {amount}`. There are two methods you can limit how many townblocks can be purchased by a town:
 
-1. If `town.max_purchased_blocks_uses_town_levels` is set to false: the max is set in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `max_purchased_blocks: '0'`.
+1. If `town.max_purchased_blocks_uses_town_levels` is set to false: the max is set in the config.yml at `max_purchased_blocks: '0'`.
 2. If `town.max_purchased_blocks_uses_town_levels` is set to true: the max is dictated via the town_level's `townBlockBuyBonusLimit` setting, allowing towns with more residents to purchase more townblocks.
 
-The price of a bought townblock is also set in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `price_purchased_bonus_townblock: '25.0'`. The price can be configured to increase with each purchase using the `price_purchased_bonus_townblock_increase: '1.0'` config setting. Using this feature, mayors can grow their town without needing new residents. Increasing costs can be seen in `/town buy bonus` output.
+The price of a bought townblock is also set in the config.yml at `price_purchased_bonus_townblock: '25.0'`. The price can be configured to increase with each purchase using the `price_purchased_bonus_townblock_increase: '1.0'` config setting. Using this feature, mayors can grow their town without needing new residents. Increasing costs can be seen in `/town buy bonus` output.
 
-As of Towny 0.96.3.0 you can set a maximum price that the `price_purchased_bonus_townblock_increase` will be able to go to. This is set at `economy.new_expand.price_purchased_bonus_townblock_max_price` in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml).
+As of Towny 0.96.3.0 you can set a maximum price that the `price_purchased_bonus_townblock_increase` will be able to go to. This is set at `economy.new_expand.price_purchased_bonus_townblock_max_price` in the config.yml.
 
 Admins are able to give/take these purchased townblocks from towns using the `/ta town TOWNNAME giveboughtblocks [#|unset]` command. Use a negative number to remove townblocks, or unset to remove all purchased townblocks.
 
 ### []()Overclaiming Townblocks
 
-As of Towny 0.99.1.0, a feature called Overclaiming has been added to Towny. It is disabled by default and has to be enabled at `town.overclaiming.being_overclaimed_allows_other_towns_to_steal_land` in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml).
+As of Towny 0.99.1.0, a feature called Overclaiming has been added to Towny. It is disabled by default and has to be enabled at `town.overclaiming.being_overclaimed_allows_other_towns_to_steal_land` in the config.yml.
 
 When the feature is enabled towns which have become "overclaimed". Towns are considered "overclaimed" when their townblock limit is less than what they have claimed, ie: 120/100 TownBlocks.
 
@@ -296,7 +296,7 @@ By default residents will have build/destroy enabled for them, you can also set 
 
 ### []()Inn Plots
 
-Inn plots are designated with `/plot set inn`. Inns are most useful when the `deny_bed_use` setting is true in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml). This setting makes it so that players cannot use beds in plots they do not personally own, *except* when that plot is an Inn plot.
+Inn plots are designated with `/plot set inn`. Inns are most useful when the `deny_bed_use` setting is true in the config.yml. This setting makes it so that players cannot use beds in plots they do not personally own, *except* when that plot is an Inn plot.
 
 Inn plot allows anyone to use a bed to set their `/res spawn` and spawn on death locations. However, Inn plots cannot be used by enemies of your nation.
 
@@ -344,7 +344,7 @@ Players which are jailed will receive a nice book explaining to them how they ca
 ### []()Farm Plots
 <p><a href="https://www.youtube.com/watch?v=gJihLaYeWR4"><img alt="Click here for Major Graft's Video about Plot Types" src="https://img.youtube.com/vi/gJihLaYeWR4/0.jpg" align=right height="200"></a></p>
 
-Farm plots are designated with `/plot set farm`. A Farm plot players to only build/destroy blocks designated in the Towny [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `global_town_settings.farm_plot_allow_blocks`. By default this list includes: ```BAMBOO,BAMBOO_SAPLING,JUNGLE_LOG,JUNGLE_SAPLING,JUNGLE_LEAVES,OAK_LOG,OAK_SAPLING,OAK_LEAVES,BIRCH_LOG,BIRCH_SAPLING,BIRCH_LEAVES,ACACIA_LOG,ACACIA_SAPLING,ACACIA_LEAVES,DARK_OAK_LOG,DARK_OAK_SAPLING,DARK_OAK_LEAVES,SPRUCE_LOG,SPRUCE_SAPLING,SPRUCE_LEAVES,BEETROOTS,COCOA,CHORUS_PLANT,CHORUS_FLOWER,SWEET_BERRY_BUSH,KELP,SEAGRASS,TALL_SEAGRASS,GRASS,TALL_GRASS,FERN,LARGE_FERN,CARROTS,WHEAT,POTATOES,PUMPKIN,PUMPKIN_STEM,ATTACHED_PUMPKIN_STEM,NETHER_WART,COCOA,VINE,MELON,MELON_STEM,ATTACHED_MELON_STEM,SUGAR_CANE,CACTUS,ALLIUM,AZURE_BLUET,BLUE_ORCHID,CORNFLOWER,DANDELION,LILAC,LILY_OF_THE_VALLEY,ORANGE_TULIP,OXEYE_DAISY,PEONY,PINK_TULIP,POPPY,RED_TULIP,ROSE_BUSH,SUNFLOWER,WHITE_TULIP,WITHER_ROSE,CRIMSON_FUNGUS,CRIMSON_STEM,CRIMSON_HYPHAE,CRIMSON_ROOTS,MUSHROOM_STEM,NETHER_WART_BLOCK,BROWN_MUSHROOM,BROWN_MUSHROOM_BLOCK,RED_MUSHROOM,RED_MUSHROOM_BLOCK,SHROOMLIGHT,WARPED_FUNGUS,WARPED_HYPHAE,WARPED_ROOTS,WARPED_STEM,WARPED_WART_BLOCK,WEEPING_VINES_PLANT,WEEPING_VINES,NETHER_SPROUTS``` 
+Farm plots are designated with `/plot set farm`. A Farm plot players to only build/destroy blocks designated in the Towny config.yml at `global_town_settings.farm_plot_allow_blocks`. By default this list includes: ```BAMBOO,BAMBOO_SAPLING,JUNGLE_LOG,JUNGLE_SAPLING,JUNGLE_LEAVES,OAK_LOG,OAK_SAPLING,OAK_LEAVES,BIRCH_LOG,BIRCH_SAPLING,BIRCH_LEAVES,ACACIA_LOG,ACACIA_SAPLING,ACACIA_LEAVES,DARK_OAK_LOG,DARK_OAK_SAPLING,DARK_OAK_LEAVES,SPRUCE_LOG,SPRUCE_SAPLING,SPRUCE_LEAVES,BEETROOTS,COCOA,CHORUS_PLANT,CHORUS_FLOWER,SWEET_BERRY_BUSH,KELP,SEAGRASS,TALL_SEAGRASS,GRASS,TALL_GRASS,FERN,LARGE_FERN,CARROTS,WHEAT,POTATOES,PUMPKIN,PUMPKIN_STEM,ATTACHED_PUMPKIN_STEM,NETHER_WART,COCOA,VINE,MELON,MELON_STEM,ATTACHED_MELON_STEM,SUGAR_CANE,CACTUS,ALLIUM,AZURE_BLUET,BLUE_ORCHID,CORNFLOWER,DANDELION,LILAC,LILY_OF_THE_VALLEY,ORANGE_TULIP,OXEYE_DAISY,PEONY,PINK_TULIP,POPPY,RED_TULIP,ROSE_BUSH,SUNFLOWER,WHITE_TULIP,WITHER_ROSE,CRIMSON_FUNGUS,CRIMSON_STEM,CRIMSON_HYPHAE,CRIMSON_ROOTS,MUSHROOM_STEM,NETHER_WART_BLOCK,BROWN_MUSHROOM,BROWN_MUSHROOM_BLOCK,RED_MUSHROOM,RED_MUSHROOM_BLOCK,SHROOMLIGHT,WARPED_FUNGUS,WARPED_HYPHAE,WARPED_ROOTS,WARPED_STEM,WARPED_WART_BLOCK,WEEPING_VINES_PLANT,WEEPING_VINES,NETHER_SPROUTS``` 
 
 Players can use `/towny allowedblocks` to see a list of a server's farmblocks.
 
@@ -357,7 +357,7 @@ Farm plots also allow player to kill animals in the plot. In order to kill the c
 
 ### []()Bank Plots
 
-Bank plots are designated with `/plot set bank`. Bank plots can be used to limit town and nation bank depositing/withdrawing. By default this setting is off but can be turned on at `bank.is_banking_limited_to_bank_plots ` in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) Bank plots are more useful for other plugins which would want to limit their banking features to within Towny bank plots.
+Bank plots are designated with `/plot set bank`. Bank plots can be used to limit town and nation bank depositing/withdrawing. By default this setting is off but can be turned on at `bank.is_banking_limited_to_bank_plots ` in the config.yml Bank plots are more useful for other plugins which would want to limit their banking features to within Towny bank plots.
 
 []()Outposts
 ------------
@@ -373,20 +373,20 @@ The residents of the Town can teleport to outposts to using `/town outpost x|nam
 
 An admin can configure how many outposts a player can claim, this is set in your permissions plugin's info/option/meta node section using the towny_maxoutposts: {number} info node. [See here.](https://github.com/TownyAdvanced/Towny/wiki/Towny-Permission-Nodes) 
 
-Alternatively, as of 0.93.0.0, you can use the config.yml's town_level and nation_level maxoutpost values to give larger towns more outposts to claim, and bonus outposts to towns in nations. This requires enabling the feature in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `global_town_settings.limit_outposts_using_town_and_nation_levels`.
+Alternatively, as of 0.93.0.0, you can use the config.yml's town_level and nation_level maxoutpost values to give larger towns more outposts to claim, and bonus outposts to towns in nations. This requires enabling the feature in the config.yml at `global_town_settings.limit_outposts_using_town_and_nation_levels`.
 
 An admin can also set a number of residents required by a town before they can claim outposts, using the `minimum_amount_of_residents_in_town_for_outpost` setting. By default there is no resident requirement. 
 
-Outposts cannot be claimed too close to other home blocks, just like when a mayor starts a town they cannot be too close. The exact number is set in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `min_distance_from_town_homeblock: 5`. In the default setting an outpost cannot be claimed within 5 townblocks of any other homeblock. 
+Outposts cannot be claimed too close to other home blocks, just like when a mayor starts a town they cannot be too close. The exact number is set in the config.yml at `min_distance_from_town_homeblock: 5`. In the default setting an outpost cannot be claimed within 5 townblocks of any other homeblock. 
 
 You can also configure how close an outpost can get to any other town's plots using `town.min_distance_for_outpost_from_plot`. 
 
-You can also set the cost of claiming an outpost in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `price_outpost: 500.0`. 
+You can also set the cost of claiming an outpost in the config.yml at `price_outpost: 500.0`. 
 
 []()Buying and Selling Land
 ----------------
 <p><a href="https://www.youtube.com/watch?v=kiOb2dxu0Zw"><img alt="Click here for Major Graft's Plot Claiming Video" src="https://img.youtube.com/vi/kiOb2dxu0Zw/0.jpg" align=right height="200"></a>
-Land is sold by Mayors to Residents that are a part of their town. `using_economy: true` must be set in [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) in order for costs to be applied. Mayors have a command used in game to set the cost of all the plots that are set for sale hence-forth.
+Land is sold by Mayors to Residents that are a part of their town. `using_economy: true` must be set in config.yml in order for costs to be applied. Mayors have a command used in game to set the cost of all the plots that are set for sale hence-forth.
 
 <blockquote>
 
@@ -419,7 +419,7 @@ A player can use `/towny plotclearblocks` to see which blocks will be removed wh
 You configure the list of Material names to be removed when this command is used.
 
 >-   The list of blockIDs is listed in the towny\data\worlds\worldname.txt @ `plotManagementMayorDelete=`
->-   Defaults for new worlds are set in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `new_world_settings.plot_management.mayor_plotblock_delete.mayor_plot_delete`
+>-   Defaults for new worlds are set in the config.yml at `new_world_settings.plot_management.mayor_plotblock_delete.mayor_plot_delete`
 
 As of Towny 0.79.1.0, players can use this command within plots they personally own.
 
@@ -602,7 +602,7 @@ As of 0.95.1.0 Villagers are protected from evil-doers.
 
 As of 0.96.2.0 Lighting Nether Portals will now require a player to place Portal Blocks. This means that servers who want players to be able to make nether portals to a world where they do not grant towny.wild permissions will be able to build a portal. The node required to build a portal that would connect into the wilderness would be `towny.wild.build.NETHER_PORTAL`. This means servers that do not grant wild permissions do not have to give `towny.wild.build.OBSIDIAN`, which would mean players could place obsidian anywhere in the wild.
 
-As of 0.97.3.0 Towny can provide a period of invulnerability from PVP combat when a player respawns. This is set in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `global_town_settings.respawn_protection`.
+As of 0.97.3.0 Towny can provide a period of invulnerability from PVP combat when a player respawns. This is set in the config.yml at `global_town_settings.respawn_protection`.
 
 ------------------------------------------------------------------------
 
@@ -679,29 +679,29 @@ Nation leaders can use 2 command to set taxes on their towns.
 -   `/nation set conqueredtax {$}`
     -   This tax is charged daily on the nation's towns which have the Conquered status, something gained from losing in a war.
     -   Failure to pay can place a town into bankruptcy (if bankruptcy is enabled.)
-    -   A nation's default conquered tax, and maximum conquered tax can be configured in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at the `nation.default_taxes.default_nation_conquered_tax` and `nation.default_taxes.max_nation_conquered_tax` settings.
+    -   A nation's default conquered tax, and maximum conquered tax can be configured in the config.yml at the `nation.default_taxes.default_nation_conquered_tax` and `nation.default_taxes.max_nation_conquered_tax` settings.
 </blockquote>
 
-Admins can set options in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) for controlling maximum/minimum tax amounts on towns. The above `max_town|nation|plot_tax_amount` options default to 1000 and `max_town_tax_percent` & `max_nation_tax_percent` which default to 25%. Which one is used depends on how the town is taxing, a flat rate or by percentage. `town.default_taxes.minimumtax` sets the minimum tax required when mayors use the '/t set taxes' command. `nation.default_taxes.minimumtax` sets the minimum tax required when nation leaders use the '/n set taxes' command. There are also settings for default taxes in new nations and new towns which can set default plottax, embassy taxes, shop taxes.
+Admins can set options in the config.yml for controlling maximum/minimum tax amounts on towns. The above `max_town|nation|plot_tax_amount` options default to 1000 and `max_town_tax_percent` & `max_nation_tax_percent` which default to 25%. Which one is used depends on how the town is taxing, a flat rate or by percentage. `town.default_taxes.minimumtax` sets the minimum tax required when mayors use the '/t set taxes' command. `nation.default_taxes.minimumtax` sets the minimum tax required when nation leaders use the '/n set taxes' command. There are also settings for default taxes in new nations and new towns which can set default plottax, embassy taxes, shop taxes.
 
 #### []()How to pay landowners
 
 A new option added to post-0.78.0.0 versions of Towny allows you to pay players money each day, based on the number of plots they own. To use this do the following:
 
--   Set a negative town upkeep and enable `use_plot_payments: true` in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml)
+-   Set a negative town upkeep and enable `use_plot_payments: true` in the config.yml
 -   At a new day the negative upkeep will be used to calculate the towns upkeep, but instead of taking it from the town, it will be divided between the plot owners.
 -   These funds are paid by the server, not the town.
 
 ### []()Upkeep
 
-Upkeep collection can be set on towns and on nations separately. Upkeep money is taken from townbanks and nationbanks and removed from the game. You can set the upkeep amounts to negative numbers to pay towns and nations instead of charging them. Upkeep is used by a server admin to remove inactive towns and nations from the server, it will also help reduce inflation in a server economy. Setting the upkeep to a negative number gives the town or nation-banks that amount each new day. Upkeep is set in [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) with two flags:
+Upkeep collection can be set on towns and on nations separately. Upkeep money is taken from townbanks and nationbanks and removed from the game. You can set the upkeep amounts to negative numbers to pay towns and nations instead of charging them. Upkeep is used by a server admin to remove inactive towns and nations from the server, it will also help reduce inflation in a server economy. Setting the upkeep to a negative number gives the town or nation-banks that amount each new day. Upkeep is set in config.yml with two flags:
 
 -   `price_nation_upkeep: 100.0`
     -   The server's daily charge on each nation. If a nation fails to pay this upkeep, all of it's member towns are kicked and the Nation is removed.
 -   `price_town_upkeep: 10.0`
     -   The server's daily charge on each town. If a town fails to pay this upkeep, all of it's residents are kicked and the town is removed.
 
-Upkeep can be modified in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) to affect different-sized towns differently. There are two ways to calculate the upkeep using the upkeep modifier found in the town_level and nation_level lines. By default the town_level and nation_level lines use the resident-count to determine upkeep via the upkeep modifier. The other option is to base it off plot-count rather than resident count. If you would like to set it based on plot-count set `town_plotbased_upkeep:true` in your [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml). When plotbased_upkeep is used you can set minimum and maximum amounts that will be charged. More information on the townLevel line and how to configure it is [here.](#configuring-town_level-and-nation_level)
+Upkeep can be modified in the config.yml to affect different-sized towns differently. There are two ways to calculate the upkeep using the upkeep modifier found in the town_level and nation_level lines. By default the town_level and nation_level lines use the resident-count to determine upkeep via the upkeep modifier. The other option is to base it off plot-count rather than resident count. If you would like to set it based on plot-count set `town_plotbased_upkeep:true` in your config.yml. When plotbased_upkeep is used you can set minimum and maximum amounts that will be charged. More information on the townLevel line and how to configure it is [here.](#configuring-town_level-and-nation_level)
 
 As of 0.95.0.0 you may now charge nations upkeep per-town at `economy.daily_taxes.nation_pertown_upkeep`. Uses total number of towns in the nation to determine upkeep instead of nation level (Number of Residents), calculated by (`number of towns in nation` X `price_nation_upkeep`). If `economy.daily_taxes.nation_pertown_upkeep_affected_by_nation_level_modifier` is true, the nation levels upkeep modifier will have an affect.
 
@@ -718,7 +718,7 @@ Admins can exempt a town from paying upkeep two ways:
 
 Towns and Nations both have banks, to which any resident can deposit money but only town mayors and nation leaders (and assistants) can withdraw from. Any money collected via taxes is deposited to the nation/town bank. When a town needs money, to claim a townblock or an outpost, it is taken from the townbank. Since mayors and nation leaders can deposit money to their respective banks, some servers will find that mayors and nation leaders shield their wealth from plugins that take a players money for dying from pvp combat. To prevent townbanks from being exploited an admin can use two options:
 
--   Admins can set a cap on a town/nation banks at `town_bank_cap` and `nation_bank_cap` in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml).
+-   Admins can set a cap on a town/nation banks at `town_bank_cap` and `nation_bank_cap` in the config.yml.
 -   Admins can use '/ta toggle withdraw' to prevent mayors and nation leaders from removing money from their bank.
 
 The cap on banks is a hard cap and does not allow any money to be added to the town/nation banks if it would put the bank over the limit. This does not remove money from town/nation banks which are already over the limit.
@@ -736,7 +736,7 @@ Players can deposit money to other town banks using `/t deposit {$} {townname}`.
 []()Town Bankruptcy
 -------------------
 
-Towny has an optional bankruptcy feature which can be enabled in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) by setting `economy.bankruptcy.enabled: true`. When enabled a town can have their bank go into a negative balance via paying upkeep and/or paying their nation's tax. 
+Towny has an optional bankruptcy feature which can be enabled in the config.yml by setting `economy.bankruptcy.enabled: true`. When enabled a town can have their bank go into a negative balance via paying upkeep and/or paying their nation's tax. 
 
 Towns that are bankrupt can use `/t deposit {amount}` to deposit money into the bank to pay back and remove the bankrupt status.
 
@@ -755,7 +755,7 @@ By default Towny will use the following formula to determine how much a town's d
 This roughly amounts to what the Town has had to spend to get to their current claims. The debt cap can be seen in the `/town` status screen.
 
 <strong>Alternatively there is a second way that debt caps can be calculated, as of Towny 0.99.3.0:</strong>
-- In the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) is a `debt_cap_uses_fixed_days` setting, that when set to true will cause a town to have a debt cap of exactly their daily upkeep cost multiplied by the `economy.bankruptcy.debt_cap.allowed_days` value, (default 7 days.)
+- In the config.yml is a `debt_cap_uses_fixed_days` setting, that when set to true will cause a town to have a debt cap of exactly their daily upkeep cost multiplied by the `economy.bankruptcy.debt_cap.allowed_days` value, (default 7 days.)
 - When paired with the `delete_towns_that_reach_debt_cap` option in the config, towns will be fully deleted in a pre-determined time frame.
 - This alternate system is good for servers that want to see bankrupt towns disappear in a predictable time frame. With the original system very large towns that have turned into ghost towns can sometimes take a long time to hit their debt cap and become deleted.
 
@@ -771,7 +771,7 @@ When `economy.bankruptcy.nation_tax.kick_towns_that_reach_debt_cap` is true a To
 []()Town Ruins
 =========
 
-Added in Towny 0.96.6.0, the Town Ruins feature enables deleted Towns to enter into a pseudo-deleted state. It is enabled in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) in the Town Ruining section. Simply put: when a town would be deleted, be it from not paying the upkeep, or someone using the delete command, the town becomes Ruined. After the configured amount of time set at `town_ruining.town_ruins.max_duration_hours` the town will become fully deleted.
+Added in Towny 0.96.6.0, the Town Ruins feature enables deleted Towns to enter into a pseudo-deleted state. It is enabled in the config.yml in the Town Ruining section. Simply put: when a town would be deleted, be it from not paying the upkeep, or someone using the delete command, the town becomes Ruined. After the configured amount of time set at `town_ruining.town_ruins.max_duration_hours` the town will become fully deleted.
 
 While ruined a town is subject to the following:
   - The townblocks cannot be claimed by other towns (they are still claimed by the town,)
@@ -782,10 +782,10 @@ While ruined a town is subject to the following:
 
 Town ruining is a useful method of preventing conquered towns from escaping their Nation by deleting their town and immediately and reclaiming their land under a new town. Town ruining was originally developed by Goosius for [SiegeWar](https://github.com/TownyAdvanced/SiegeWar).
 
-As of Towny 0.99.1.0 you can cause the town's remaining bank balance to be sent to the nation bank. This is disabled by default but can be enabled in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `town_ruining.town_ruins.town_bank_is_sent_to_nation`.
+As of Towny 0.99.1.0 you can cause the town's remaining bank balance to be sent to the nation bank. This is disabled by default but can be enabled in the config.yml at `town_ruining.town_ruins.town_bank_is_sent_to_nation`.
 
 ### Town Reclaiming
-Town reclaiming is enabled in the [config.yml](https://github.com/TownyAdvanced/Towny/wiki/Default-Config.yml) at `town_ruining.town_ruins.reclaim_enabled`. When enabled any town member will be able to use the `/town reclaim` command in order to become the town's new mayor. This command will cost money, which is configured at `economy.new_expand.price_reclaim_ruined_town` and can be seen in the `/towny prices` screen.
+Town reclaiming is enabled in the config.yml at `town_ruining.town_ruins.reclaim_enabled`. When enabled any town member will be able to use the `/town reclaim` command in order to become the town's new mayor. This command will cost money, which is configured at `economy.new_expand.price_reclaim_ruined_town` and can be seen in the `/towny prices` screen.
 
 Town reclamation can be limited to only be allowed after an amount of time has passed, configured at `town_ruining.town_ruins.min_duration_hours` which by default is set to 4 hours.
   
