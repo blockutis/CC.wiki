@@ -179,51 +179,16 @@ As of 0.96.3.0 you can set the maximum price that the `economy.new_expand.price_
 
 As of 0.99.0.0 you can force Towns to claim their land in different shapes. The `town.min_adjacent_blocks` found in the config.yml sets a rule on how many adjacent townblocks must be next to a plot in order to be claimed by a town. By default this is set to -1 and is inactive but when set to 2 or 3 it can be used to prevent claiming in straight lines.
 
-### []()Setting How Many Town Blocks A Town Receives
+### []()How Many Town Blocks A Town Receives
 
-You can change how many town blocks a town gets to claim. This is done in two places. Towny checks first in the config.yml at ` town_block_ratio: 8 ` and by default gives a town 8 townblocks per resident. You can override this by setting ` town_block_ratio: 0 ` and using the town_level section of the config.yml More information on the town_level line and how to configure it is [here.](#configuring-town_level-and-nation_level) The config setting `town.town_block_limit` determines the absolute maximum number of TownBlocks a Town can accrue, when the setting is larger than 0.
-
-As of Towny 0.98.0.0 it is possible for a town to receieve an unlimited amount of townblocks. This is done via the config, by setting the `town_block_ratio` to -1 (affecting all towns,) or via the `/ta town TOWNNAME toggle unlimitedclaims` command (affecting just one town.)
+Towns get 10 claim blocks per resident in the town. Towns can also buy bonus claim blocks, depending on how big the town is.
 
 ### []()Buying Townblocks
 
 Normally Towny limits a town's townblocks to a number based on resident count or town_level. Towny allows towns to purchase additional townblocks that the town can then claim, using `/town buy bonus {amount}`. There are two methods you can limit how many townblocks can be purchased by a town:
 
-1. If `town.max_purchased_blocks_uses_town_levels` is set to false: the max is set in the config.yml at `max_purchased_blocks: '0'`.
-2. If `town.max_purchased_blocks_uses_town_levels` is set to true: the max is dictated via the town_level's `townBlockBuyBonusLimit` setting, allowing towns with more residents to purchase more townblocks.
+The price of a bonus townblock increases with each purchase, and maxes out at $10,000. Increasing costs can be seen in `/town buy bonus` output.
 
-The price of a bought townblock is also set in the config.yml at `price_purchased_bonus_townblock: '25.0'`. The price can be configured to increase with each purchase using the `price_purchased_bonus_townblock_increase: '1.0'` config setting. Using this feature, mayors can grow their town without needing new residents. Increasing costs can be seen in `/town buy bonus` output.
-
-As of Towny 0.96.3.0 you can set a maximum price that the `price_purchased_bonus_townblock_increase` will be able to go to. This is set at `economy.new_expand.price_purchased_bonus_townblock_max_price` in the config.yml.
-
-Admins are able to give/take these purchased townblocks from towns using the `/ta town TOWNNAME giveboughtblocks [#|unset]` command. Use a negative number to remove townblocks, or unset to remove all purchased townblocks.
-
-### []()Overclaiming Townblocks
-
-As of Towny 0.99.1.0, a feature called Overclaiming has been added to Towny. It is disabled by default and has to be enabled at `town.overclaiming.being_overclaimed_allows_other_towns_to_steal_land` in the config.yml.
-
-When the feature is enabled towns which have become "overclaimed". Towns are considered "overclaimed" when their townblock limit is less than what they have claimed, ie: 120/100 TownBlocks.
-
-Land is stolen one plot at a time using the the `/t takeoverclaim` command. It has some requirements:
-- This command must be used at the edge of a town, which is adjacent to your town.
-- Your own town cannot be overclaimed.
-- You must be able to pay the special cost set in the config at `economy.takeoverclaim.price`
-- Towns can only have land stolen from them until they are no longer overclaimed!
-- (Optionally) the town that is overclaiming land from another might have to be of a certain age, preventing new towns from being made to overclaim land.
-- (Optionally) there might be a cooldown on using the `/t takeoverclaim' command.
-
-TownBlocks that can be stolen will have a [TakeoverClaim Available] added to their ChunkNotification.
-
-Mayors of overclaimed towns, and potentially-soon-overclaimed towns will see various messages warning them:
-- on login while being overclaimed, 
-- when they approach their claim limit while claiming land, 
-- and when they lose a resident that would put them at risk of being overclaimed.
-
-Overclaiming does not allow a town to be split into two separate parts, requiring the Town that is stealing land to work from the outside inwards.
-
-Important: 
-- It is highly recommended to only use this on servers where outposts are disabled, and requiring a number of adjacent claims over 1 is enabled.
-- There is an option to prevent stealing land too close to a Town's HomeBlock in the config at `town.overclaiming.overclaiming_prevented_by_homeblock_radius`!
 
 []()Plot Groups
 ---------------
@@ -271,28 +236,6 @@ Arena plots are designated with `/plot set arena.` PVP is on all the time in are
 ### []()Embassy Plots
 
 Embassy plots are designated with `/plot set embassy`. A mayor can use `/town set embassyprice {$$}` to set how much embassy plots are sold at by default. This can be overriden when a mayor puts the actual plot up for sale with `/plot forsale {$$}`. A mayor can also charge an additional embassytax with `/town set embassytax {$$}`. This tax is charged in addition to the normal plottax. An embassy plot can be bought by any player, whether they are in a town or not, as long as they have the `towny.command.plot.claim` permission node. The townblock remains owned by the host-town and a mayor from the host-town can take the plot from the owner at any time. Embassy plots can also be changed into shop plots, allowing for larger shop towns, where many different towns' players can set up shops. When a player leaves a town they do not lose ownership of their plots if those plots are set to be Embassy plots.
-
-### []()Wilds Plots
-
-Wilds plots are designated with `/plot set wilds`. A wilds plot allows residents to destroy the blocks found on the wild ignore ID list. This includes ores, trees, flowers, mushrooms and other harvestable blocks by default. 
-It does not include stone, dirt, grass and other terrain blocks. It is useful for creating tree farms, and protecting the terrain around a town, while still allowing residents to cut trees and explore caves. 
-
-A player can use `/towny wildsblocks` to see a server's allowed wilds plots blocks.
-
-Setting up wilds plots can be slightly complex, here are instructions.
-
-<blockquote>
-
-1.  Navigate to your towny\data\worlds\WORLDNAME.txt file
-2.  Set:
-    -   unclaimedZoneBuild=false
-    -   unclaimedZoneDestroy=false
-
-3.  Configure the unclaimedZoneIgnoreIds line to include the blocks you would like players to break/build.
-4.  Go to the Wilds plots you can set using `/plot set wilds`
-
-By default residents will have build/destroy enabled for them, you can also set allies or outsiders perms if you want non-town-members to use the Wilds plots.
-</blockquote>
 
 ### []()Inn Plots
 
@@ -344,16 +287,13 @@ Players which are jailed will receive a nice book explaining to them how they ca
 ### []()Farm Plots
 <p><a href="https://www.youtube.com/watch?v=gJihLaYeWR4"><img alt="Click here for Major Graft's Video about Plot Types" src="https://img.youtube.com/vi/gJihLaYeWR4/0.jpg" align=right height="200"></a></p>
 
-Farm plots are designated with `/plot set farm`. A Farm plot players to only build/destroy blocks designated in the Towny config.yml at `global_town_settings.farm_plot_allow_blocks`. By default this list includes: ```BAMBOO,BAMBOO_SAPLING,JUNGLE_LOG,JUNGLE_SAPLING,JUNGLE_LEAVES,OAK_LOG,OAK_SAPLING,OAK_LEAVES,BIRCH_LOG,BIRCH_SAPLING,BIRCH_LEAVES,ACACIA_LOG,ACACIA_SAPLING,ACACIA_LEAVES,DARK_OAK_LOG,DARK_OAK_SAPLING,DARK_OAK_LEAVES,SPRUCE_LOG,SPRUCE_SAPLING,SPRUCE_LEAVES,BEETROOTS,COCOA,CHORUS_PLANT,CHORUS_FLOWER,SWEET_BERRY_BUSH,KELP,SEAGRASS,TALL_SEAGRASS,GRASS,TALL_GRASS,FERN,LARGE_FERN,CARROTS,WHEAT,POTATOES,PUMPKIN,PUMPKIN_STEM,ATTACHED_PUMPKIN_STEM,NETHER_WART,COCOA,VINE,MELON,MELON_STEM,ATTACHED_MELON_STEM,SUGAR_CANE,CACTUS,ALLIUM,AZURE_BLUET,BLUE_ORCHID,CORNFLOWER,DANDELION,LILAC,LILY_OF_THE_VALLEY,ORANGE_TULIP,OXEYE_DAISY,PEONY,PINK_TULIP,POPPY,RED_TULIP,ROSE_BUSH,SUNFLOWER,WHITE_TULIP,WITHER_ROSE,CRIMSON_FUNGUS,CRIMSON_STEM,CRIMSON_HYPHAE,CRIMSON_ROOTS,MUSHROOM_STEM,NETHER_WART_BLOCK,BROWN_MUSHROOM,BROWN_MUSHROOM_BLOCK,RED_MUSHROOM,RED_MUSHROOM_BLOCK,SHROOMLIGHT,WARPED_FUNGUS,WARPED_HYPHAE,WARPED_ROOTS,WARPED_STEM,WARPED_WART_BLOCK,WEEPING_VINES_PLANT,WEEPING_VINES,NETHER_SPROUTS``` 
+Farm plots are designated with `/plot set farm`. A Farm plot allows residents to only build/destroy certain blocks. By default this list includes: ```BAMBOO,BAMBOO_SAPLING,JUNGLE_LOG,JUNGLE_SAPLING,JUNGLE_LEAVES,OAK_LOG,OAK_SAPLING,OAK_LEAVES,BIRCH_LOG,BIRCH_SAPLING,BIRCH_LEAVES,ACACIA_LOG,ACACIA_SAPLING,ACACIA_LEAVES,DARK_OAK_LOG,DARK_OAK_SAPLING,DARK_OAK_LEAVES,SPRUCE_LOG,SPRUCE_SAPLING,SPRUCE_LEAVES,BEETROOTS,COCOA,CHORUS_PLANT,CHORUS_FLOWER,SWEET_BERRY_BUSH,KELP,SEAGRASS,TALL_SEAGRASS,GRASS,TALL_GRASS,FERN,LARGE_FERN,CARROTS,WHEAT,POTATOES,PUMPKIN,PUMPKIN_STEM,ATTACHED_PUMPKIN_STEM,NETHER_WART,COCOA,VINE,MELON,MELON_STEM,ATTACHED_MELON_STEM,SUGAR_CANE,CACTUS,ALLIUM,AZURE_BLUET,BLUE_ORCHID,CORNFLOWER,DANDELION,LILAC,LILY_OF_THE_VALLEY,ORANGE_TULIP,OXEYE_DAISY,PEONY,PINK_TULIP,POPPY,RED_TULIP,ROSE_BUSH,SUNFLOWER,WHITE_TULIP,WITHER_ROSE,CRIMSON_FUNGUS,CRIMSON_STEM,CRIMSON_HYPHAE,CRIMSON_ROOTS,MUSHROOM_STEM,NETHER_WART_BLOCK,BROWN_MUSHROOM,BROWN_MUSHROOM_BLOCK,RED_MUSHROOM,RED_MUSHROOM_BLOCK,SHROOMLIGHT,WARPED_FUNGUS,WARPED_HYPHAE,WARPED_ROOTS,WARPED_STEM,WARPED_WART_BLOCK,WEEPING_VINES_PLANT,WEEPING_VINES,NETHER_SPROUTS``` 
 
 Players can use `/towny allowedblocks` to see a list of a server's farmblocks.
 
 Who can build/destroy these blocks is still determined by the plot's perm line seen in the `/plot perm` screen. This means that if B=rnao, anyone can plant/place the allowed blocks in the plot. If the B=r--- then only town residents can plant/place the allowed blocks. 
 
-If admins want, they can add FARMLAND to the allowed blocks list, which will allow anyone allowed via the perm line to also make farmland with a hoe. By default FARMLAND is not included and only admins/mayors/assistants will be able to create farmland with a hoe. Towny already protects farmland from being stomped into grass, so farmland will only return to dirt if it is not irrigated. 
-
-Farm plots also allow player to kill animals in the plot. In order to kill the configured animals list the player must be able to break wheat blocks on the plot. The list of animals is set in the config at `global_town_settings.farm_animals`. By default this list includes `PIG,COW,CHICKEN,SHEEP,MOOSHROOM`.
-
+Farm plots also allow player to kill certain animals in the plot. In order to kill the configured animals list the player must be able to break wheat blocks on the plot. By default this list includes `PIG,COW,CHICKEN,SHEEP,MOOSHROOM`.
 
 ### []()Bank Plots
 
@@ -371,22 +311,14 @@ The residents of the Town can teleport to outposts to using `/town outpost x|nam
 >-   where name:1asdasda - useful for when a plot name begins with a number.
 
 
-An admin can configure how many outposts a player can claim, this is set in your permissions plugin's info/option/meta node section using the towny_maxoutposts: {number} info node. [See here.](https://github.com/TownyAdvanced/Towny/wiki/Towny-Permission-Nodes) 
-
-Alternatively, as of 0.93.0.0, you can use the config.yml's town_level and nation_level maxoutpost values to give larger towns more outposts to claim, and bonus outposts to towns in nations. This requires enabling the feature in the config.yml at `global_town_settings.limit_outposts_using_town_and_nation_levels`.
-
-An admin can also set a number of residents required by a town before they can claim outposts, using the `minimum_amount_of_residents_in_town_for_outpost` setting. By default there is no resident requirement. 
-
 Outposts cannot be claimed too close to other home blocks, just like when a mayor starts a town they cannot be too close. The exact number is set in the config.yml at `min_distance_from_town_homeblock: 5`. In the default setting an outpost cannot be claimed within 5 townblocks of any other homeblock. 
 
-You can also configure how close an outpost can get to any other town's plots using `town.min_distance_for_outpost_from_plot`. 
-
-You can also set the cost of claiming an outpost in the config.yml at `price_outpost: 500.0`. 
+The cost of claiming an outpost is $2,000.
 
 []()Buying and Selling Land
 ----------------
 <p><a href="https://www.youtube.com/watch?v=kiOb2dxu0Zw"><img alt="Click here for Major Graft's Plot Claiming Video" src="https://img.youtube.com/vi/kiOb2dxu0Zw/0.jpg" align=right height="200"></a>
-Land is sold by Mayors to Residents that are a part of their town. `using_economy: true` must be set in config.yml in order for costs to be applied. Mayors have a command used in game to set the cost of all the plots that are set for sale hence-forth.
+Land is sold by Mayors to Residents that are a part of their town. Mayors have a command used in game to set the cost of all the plots that are set for sale hence-forth.
 
 <blockquote>
 
@@ -409,21 +341,13 @@ A hud version of the map can be seen using `/towny map hud`.
 
 ### []()Plot-Owners' and Mayors' `/plot clear` command
 
-A feature available only to Town Mayors on public town land: `/plot clear`. This command is meant to be used after a plot was personally owned by a resident, who either moved to another plot or left town. By default this list includes only signs, useful for mayors to remove sign-protection on doors, chests, furnaces, dispensers and trapdoors given via Lockette or Deadbolt.
+A feature available only to Town Mayors on public town land: `/plot clear`. This command is meant to be used after a plot was personally owned by a resident, who either moved to another plot or left the town. By default this list includes only signs.
+
+Residents can also use this command within plots they personally own.
 
 A player can use `/towny plotclearblocks` to see which blocks will be removed when /plot clear is used.
 
->-   Disabling this feature is done in the in the towny\data\worlds\worldname.txt @ `usingPlotManagementMayorDelete=false` or via the `/tw toggle plotcleardelete` command, in the applicable world.
->-   Disabling this feature for new worlds is done in the config at `new_world_settings.plot_management.mayor_plotblock_delete.enabled`
-
-You configure the list of Material names to be removed when this command is used.
-
->-   The list of blockIDs is listed in the towny\data\worlds\worldname.txt @ `plotManagementMayorDelete=`
->-   Defaults for new worlds are set in the config.yml at `new_world_settings.plot_management.mayor_plotblock_delete.mayor_plot_delete`
-
-As of Towny 0.79.1.0, players can use this command within plots they personally own.
-
-### []()Wilderness Regeneration
+### []()Block Regeneration
 
 #### Entity Explosions
 This feature regenerates explosions made by entities, such as Creepers, Wither Skulls, Ender Dragons, and others.
