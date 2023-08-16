@@ -18,7 +18,6 @@ Use this page to learn how Towny works, how various settings affect the game pla
     -   [Outposts](#outposts)
     -   [Buying and Selling Land](#buying-and-selling-land)
     -   [Using the Maps](#using-the-maps)
-    -   [Plot Regeneration & Unclaimed Plots](#plot-regeneration--unclaimed-plots)
 -   [How Towny Lets Players Protect Their Blocks](#how-towny-lets-players-protect-their-blocks)
     -   [Towny Plot Perms](#towny-plot-perms)
     -   [Protection Additions Found in Towny Advanced](#protection-additions-found-in-towny-advanced)
