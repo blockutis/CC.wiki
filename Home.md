@@ -1,4 +1,4 @@
-Welcome to the CC wiki!
+Welcome to the CladeCraft Wiki!
 
 ***
 
