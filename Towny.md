@@ -8,8 +8,6 @@ Use this page to learn how Towny works, how various settings affect the game pla
     -   [Outlaws](#outlaws)
     -   [Nations](#nations)
     -   [Nation Leaders](#nation-leaders)
-    -   [Configuring Mayor and Nation leader Titles, Town and Nation Names](#configuring-mayor-and-nation-leader-titles-town-and-nation-names)
-    -   [Configuring town_level and nation_level](#configuring-town_level-and-nation_level)
 -   [How Towns Grow](#how-towns-grow)
     -   [Starting a Town](#starting-a-town)
     -   [Joining Towns](#joining-towns)
