@@ -3,4 +3,5 @@ Welcome to the CC wiki!
 ***
 
 Pages:
-[Towny](https://github.com/blockutis/CC/wiki/Towny)
+[SiegeWar](https://github.com/blockutis/CC/wiki/SiegeWar)
+[Vote Links](https://github.com/blockutis/CC/wiki/Vote)
