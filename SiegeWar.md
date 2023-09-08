@@ -10,15 +10,8 @@
 * 🌍 Geopolitical Results:
   * If the attackers win, they can **Plunder** the town.
   * If the attackers win, they can **Capture** the town and add it to their nation.
-## 🛡️ Assign Military Ranks
-* 👉 Before players can participate in sieges, kings/mayors must assign military ranks.
-* 💂 Nation Military Ranks:
-  * **Private, Sergeant, Lieutenant, Captain, Major, Colonel**: Can gain Battle Points.
-  * **General**: As above, plus can assign nation military ranks, start/abandon sieges, and plunder/capture.
-* 💂 Town Military Ranks:
-  * **Guard**: Can gain battle points.
 ## 🔥 Start Siege
-* ⛳ On Thursday, as a nation king or general, place a non-white banner in the wilderness near a town:
+* ⛳ As a nation king or general, place a non-white banner in the wilderness near a town:
   * This is the **Siege Banner**.
   * This action will start a new siege at the town.
   * Each nation can have a maximum of 3 offensive sieges at any one time.
