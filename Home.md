@@ -8,7 +8,7 @@ Welcome to the CladeCraft Wiki!
 
 ## [Towny](https://github.com/blockutis/CC/wiki/Towny)
 
-## [Towny-Commands](https://github.com/blockutis/CC/wiki/Towny-Commands)
+## [Towny-Commands](https://github.com/blockutis/CC/wiki/Towny%E2%80%90Commands)
 
 ## [Vampirism](https://github.com/blockutis/CC/wiki/Vampirism)
 
