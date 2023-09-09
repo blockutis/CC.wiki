@@ -6,4 +6,10 @@ Welcome to the CladeCraft Wiki!
 
 ## [SiegeWar](https://github.com/blockutis/CC/wiki/SiegeWar)
 
+## [Towny](https://github.com/blockutis/CC/wiki/Towny)
+
+## [Towny-Commands](https://github.com/blockutis/CC/wiki/Towny-Commands)
+
+## [Vampirism](https://github.com/blockutis/CC/wiki/Vampirism)
+
 ## [Vote Links](https://github.com/blockutis/CC/wiki/Vote)
