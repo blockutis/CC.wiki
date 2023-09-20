@@ -1,3 +1,7 @@
+# Intro
+Ancient powers of true **light and darkness** have awoken. Through the use of **altars**, these powers tap into our dimension; in recent times the darkness has gained a stronger connection. It spreads as an **infectious disease** that only the **altars of light and holy water can cure**. Those who embrace the dark disease are granted the powerful curse of **Vampirism**. **Anyone can become a vampire**, but do you want to? During daytime vampires cower from **sunlight**. During the night the humans reach for their **holy water and wooden stakes** as the vampires roam the lands with inhuman **strength, speed, and levitation**-powers. Driven by their endless **bloodlust**, they devour all living in their way.
+
+
 ## Description
 Vampirism adds the option for players to become vampires, which grants them certain benefits and weaknesses.
 ## Altars
