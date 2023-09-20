@@ -32,7 +32,8 @@ To use an altar, **right-click the main block** ([gold ](http://www.minecraftwik
 
 ### Altar of Darkness
 <img src="https://github.com/blockutis/CC/assets/105829769/f9b4def7-35ef-4a19-b5e7-36ecd260ce56" width="400">
-*This is just an example. Your altar can have a different design*
+
+_This is just an example. Your altar can have a different design_
 A Gold Block with these blocks within a 10 block radius:
 - 20 Obsidian
 - 5 Web
