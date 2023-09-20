@@ -28,12 +28,13 @@ Ancient powers of true **light and darkness** have awoken. Through the use of **
 The dark disease is **not to be confused with Vampirism**. The dark disease will make you sicker and sicker until you finally turn into a vampire. This will take around 3 in-game day-night cycles. Use /v s,show to see your current state of disease. **To contract the disease**, you can use an Altar of Darkness. You also risk infection if you accept a **blood offer** from a vampire or engage in **close-combat** with one. Vampires may decide if they intend to infect during combat or not. For each attack (from either you or the vampire) the risk is 5% with intent and a 0.3% without (**/v i,intend**). **To stop the disease**, you can use an Altar of Light or holy water (sparkling splash potion). The disease will not reset if you log off or die. **To cure fully infected vampirism**, you need to use an Altar of Light.
 
 # The Altars of Darkness and Light
-To use an altar, **right-click the main block** ([gold ](http://www.minecraftwiki.net/wiki/Gold_%28Block%29)or [lapis lazuli](http://www.minecraftwiki.net/wiki/Lapis_Lazuli_%28Block%29)). Altars **can be built by anyone**. The altars are made of the main block and secondary blocks.
+To use an altar, **right-click the main block** (gold or lapis lazuli). Altars **can be built by anyone**. The altars are made of the main block and secondary blocks.
 
 ### Altar of Darkness
 <img src="https://github.com/blockutis/CC/assets/105829769/f9b4def7-35ef-4a19-b5e7-36ecd260ce56" width="400">
 
 _This is just an example. Your altar can have a different design_
+
 A Gold Block with these blocks within a 10 block radius:
 - 20 Obsidian
 - 5 Web
