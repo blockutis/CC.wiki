@@ -138,23 +138,18 @@ The Sun is the main vampire _**dis**_-advantage. When vampires are exposed to su
 
 Vampires can see their temperature at any time using the command **/v s,show**. In full cover vampires will cool down. Vampires will start heating up if they are exposed to the sun during a clear, sunny day.
 
+# Stakes and Holy Water
+A bloodlusting vampire is a very strong opponent. They are however very weak against wooden stakes and holy water. Rely on these two tools and you may protect yourself as the sun goes down.
 
+ ........... **Wooden stakes** deal three times the damage of a diamond-sword to vampires. All of these items are considered wooden stakes: **Stick, Wooden Sword, Wooden Axe, Wooden Pickaxe, Wooden Spade, Wooden Hoe, Sign, Torch, Redstone Torch, Fence** and **Fence Gate**.
 
+<img src="https://github.com/blockutis/CC/assets/105829769/b7675e39-5e82-43ea-9349-1969e5100bbf" width="45">
 
+ . **Holy water is a splash potion**. The ingredients required are 1 [Infused Water]. Hold the Infused Water and right-click an altar of light to create the splash potion. In you inventory this potion is called **“Holy Water”** and has two effects. The potion cures those infected with the dark disease. It will not cure full vampires though. A vampire hit with holy water will suffer a **70% temperature increase**. This means vampire will go blind and catch fire if they are hit by two holy water potions. The only damage taken is the one from burning but as the vampire is in no condition to fight the best way of action in that case is to flee before someone gets close with a wooden stake.
 
-## Description
-Vampirism adds the option for players to become vampires, which grants them certain benefits and weaknesses.
-## Altars
-Altars are player-built structures which serve multiple purposes. There are two types of altars: Light altars and Dark altars.
+# Bloodlust
+Bloodlust is the main vampire advantage. During bloodlust, damage is increased by 15%, but most importantly the vampires **run with intense speed and jump incredibly high** with increased air maneuvering. During bloodlust you will have Speed 3 and Jump 3. Vampires usually have a stationary food level. In bloodlust their food level will however drop on a time basis. After one minute the vampire is too hungry/thirsty to use bloodlust. A vampire in bloodlust emits a smoke-trail while moving. Apart from being a nice effect it’s a way to distinguish vampires from flyhackers.
 
-Light altars allow infected players to cure themselves of vampirism, and also allow uninfected players to create Holy Water.
-A light altar is built with a lapis block surrounded by 2 diamond blocks, 20 glowstone blocks, 5 poppies and 5 dandelions within a 10 block radius of it.
-An example of a light altar:
+# Night Vision
+Vampires can use night vision any time they want. It can be toggled on and off using the command “/v n”. The night vision is free and does not consume food level. It works just like the potion effect but you don’t emit particles. This way others can’t see you are using night vision.
 
-<img src="https://github.com/blockutis/CC/assets/105829769/3de79f0a-b945-40b6-ba91-30fb1eb6e9edg" width="400">
-
-Dark altars allow uninfected players to purposefully infect themselves with the dark disease, and also allows vampires to activate the Undying Night.
-A dark altar is built with a gold block surrounded by 2 diamond blocks, 20 obsidian, 5 dead bushes, and 5 cobwebs within a 10 block radius of it.
-An example of a dark altar:
-
-<img src="https://github.com/blockutis/CC/assets/105829769/f9b4def7-35ef-4a19-b5e7-36ecd260ce56" width="400">
