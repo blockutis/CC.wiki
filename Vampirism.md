@@ -40,7 +40,24 @@ A Gold Block with these blocks within a 10 block radius:
 - 5 Web
 - 5 Dead Bush
 - 2 Diamond Block
+
 The altar of darkness can be used to contract the dark disease that, after some time, will turn you into a vampire (you will _**not**_ turn instantly). To activate the altar you need these items in your inventory: 1 Mushroom Stew, 10 Bones, 10 Gunpowder, and 10 Redstone
+
+### Altar of Light
+<img src="https://github.com/blockutis/CC/assets/105829769/3de79f0a-b945-40b6-ba91-30fb1eb6e9edg" width="400">
+
+_This is just an example. Your altar can have a different design_
+
+A Lapis Lazuli Block with these blocks within a **10 block radius**:
+- 30 Glowstone
+- 5 Dandelions
+- 5 Poppies
+- 2 Diamond Blocks
+The altar of light **removes the dark disease for free**. To **cure yourself** from vampirism you need these items: 1 Water Bucket, 1 Diamond, 20 Sugar, and 20 Wheat. To create **holy water**, you need these items in your inventory: 1 Infused Water and 1 Lapis Lazuli. Right click the Lapis Lazuli Block with the Infused Water. Only non-vampires can create holy water.
+
+# Offer and Accept Blood
+Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a,accept** to trade blood. What you actually trade is food-level. This way vampires can have **“blood-slaves”**. It’s also a way to **transfer the dark disease**. You can at most offer 20 (all your blood). If you offer all 20 the infection risk is 100%. If you offer 4 the risk is 20% etc. Drinking blood from others is **visible to others**. If you want to keep your vampirism secret you must thus avoid drinking blood in crowded areas. Finally we suggest you try drinking blood from yourself. **Try /v offer [YourOwnPlayerName].**
+
 
 
 
