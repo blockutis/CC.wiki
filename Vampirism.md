@@ -67,6 +67,9 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 <img src="https://github.com/blockutis/CC/assets/105829769/f312e59d-cd39-4b24-9658-376f609ee961" width="24">
 <img src="https://github.com/blockutis/CC/assets/105829769/cf9e96b3-40d7-453e-987a-3ebf4ee6a915" width="48">
 <img src="https://github.com/blockutis/CC/assets/105829769/70cccd48-7f17-441a-9578-34ccfb6d6646" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/b1e94788-6103-4221-9aba-79f849a36dda" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/9ec6bd76-4e50-4e07-a87f-9a66c85a3509" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/08868197-5681-4895-88b0-02e233bfd3f5" width="24">
 
 
 
@@ -82,9 +85,9 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 | Camel | <img src="https://github.com/blockutis/CC/assets/105829769/f312e59d-cd39-4b24-9658-376f609ee961" width="24"> | 8 |
 | Cows | <img src="https://github.com/blockutis/CC/assets/105829769/cf9e96b3-40d7-453e-987a-3ebf4ee6a915" width="48"> | 8 |
 | Hoglin | <img src="https://github.com/blockutis/CC/assets/105829769/70cccd48-7f17-441a-9578-34ccfb6d6646" width="24"> | 8 |
-| Polar Bear |  | 8 |
-| Goat |  | 6 |
-| Horses |  | 6 |
+| Polar Bear | <img src="https://github.com/blockutis/CC/assets/105829769/b1e94788-6103-4221-9aba-79f849a36dda" width="24"> | 8 |
+| Goat | <img src="https://github.com/blockutis/CC/assets/105829769/9ec6bd76-4e50-4e07-a87f-9a66c85a3509" width="24"> | 6 |
+| Horses | <img src="https://github.com/blockutis/CC/assets/105829769/08868197-5681-4895-88b0-02e233bfd3f5" width="24"> | 6 |
 | Llamas |  | 6 |
 | Panda |  | 6 |
 | Pig |  | 6 |
