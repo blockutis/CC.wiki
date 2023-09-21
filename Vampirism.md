@@ -76,6 +76,10 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 <img src="https://github.com/blockutis/CC/assets/105829769/ee1da501-df1b-4d64-b478-d1bb08f9ebcd" width="70">
 <img src="https://github.com/blockutis/CC/assets/105829769/6cbd1e20-ac82-4c6f-b26a-151b7e1f86fa" width="24">
 <img src="https://github.com/blockutis/CC/assets/105829769/5a98cf7d-a1d1-4ad3-ba39-beb6dedf25c8" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/7f424eae-1e96-4b0c-98bb-eb09eae6c45c" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/6ba4e749-18c4-462f-b2cd-a5797fdd70d8" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/dfad1b7b-fc40-49ed-8579-02c29fd12c5d" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/fc45e977-e8bf-4a26-b8f8-7516fb372063" width="24">
 
 
 
@@ -102,10 +106,10 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 | Piglins | <img src="https://github.com/blockutis/CC/assets/105829769/ee1da501-df1b-4d64-b478-d1bb08f9ebcd" width="70"> | 6 |
 | Ravager | <img src="https://github.com/blockutis/CC/assets/105829769/6cbd1e20-ac82-4c6f-b26a-151b7e1f86fa" width="24"> | 6 |
 | Sheep | <img src="https://github.com/blockutis/CC/assets/105829769/5a98cf7d-a1d1-4ad3-ba39-beb6dedf25c8" width="24"> | 6 |
-| Sniffer |  | 6 |
-| Fox |  | 5 |
-| Chicken |  | 4 |
-| Rabbit |  | 4 |
+| Sniffer | <img src="https://github.com/blockutis/CC/assets/105829769/7f424eae-1e96-4b0c-98bb-eb09eae6c45c" width="24"> | 6 |
+| Fox | <img src="https://github.com/blockutis/CC/assets/105829769/6ba4e749-18c4-462f-b2cd-a5797fdd70d8" width="24"> | 5 |
+| Chicken | <img src="https://github.com/blockutis/CC/assets/105829769/dfad1b7b-fc40-49ed-8579-02c29fd12c5d" width="24"> | 4 |
+| Rabbit | <img src="https://github.com/blockutis/CC/assets/105829769/fc45e977-e8bf-4a26-b8f8-7516fb372063" width="24"> | 4 |
 | Strider |  | 4 |
 | Turtle |  | 4 |
 | Wolf |  | 4 |
