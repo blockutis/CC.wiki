@@ -32,7 +32,7 @@ To use an altar, **right-click the main block** (gold or lapis lazuli). Altars *
 
 | Altar of Darkness | Altar of Light |
 | - | - |
-| <img src="https://github.com/blockutis/CC/assets/105829769/f9b4def7-35ef-4a19-b5e7-36ecd260ce56" width="400"> | <img src="https://github.com/blockutis/CC/assets/105829769/3de79f0a-b945-40b6-ba91-30fb1eb6e9edg" width="400"> |
+| <img src="https://github.com/blockutis/CC/assets/105829769/f9b4def7-35ef-4a19-b5e7-36ecd260ce56" width="400">_This is just an example. Your altar can have a different design_ | <img src="https://github.com/blockutis/CC/assets/105829769/3de79f0a-b945-40b6-ba91-30fb1eb6e9edg" width="400">_This is just an example. Your altar can have a different design_ |
 | _This is just an example. Your altar can have a different design_ | _This is just an example. Your altar can have a different design_ |
 | A Gold Block with these blocks within a 10 block radius: | A Gold Block with these blocks within a 10 block radius: |
 ### Altar of Darkness
