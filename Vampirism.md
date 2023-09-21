@@ -125,6 +125,19 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 | Parrot | <img src="https://github.com/blockutis/CC/assets/105829769/33e98c4a-27ed-41fa-aac3-c56efc380678" width="24"> | 1 |
 | Fish | <img src="https://github.com/blockutis/CC/assets/105829769/4c242bc0-da79-48d3-906f-a7b8a2bdb84c" width="72"> | 1 |
 
+# The Sun
+The Sun is the main vampire _**dis**_-advantage. When vampires are exposed to sunlight their body temperature will increase quickly. Vampires simply can’t stand sunlight.
+
+| Temperature | Effects |
+| - | - |
+| 20% | Nausea |
+| 30% | Nausea, Weakness |
+| 50% | Nausea, Weakness, Slowness, |
+| 80% | Nausea, Weakness, Slowness, Blindness |
+| 90% | Nausea, Weakness, Slowness, Blindness, Burning |
+
+Vampires can see their temperature at any time using the command **/v s,show**. In full cover vampires will cool down. Vampires will start heating up if they are exposed to the sun during a clear, sunny day.
+
 
 
 
