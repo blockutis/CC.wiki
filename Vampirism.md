@@ -83,6 +83,7 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 <img src="https://github.com/blockutis/CC/assets/105829769/200d68c0-ffcf-4145-a3b6-8de194d816b0" width="24">
 <img src="https://github.com/blockutis/CC/assets/105829769/acd12307-200a-4357-9af7-0749c2af48bf" width="24">
 <img src="https://github.com/blockutis/CC/assets/105829769/f5ca974a-999d-4aaf-bce9-52bd0e01a25f" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/1d910c1e-693a-4f24-988c-be6b93100166" width="48">
 
 
 
@@ -116,7 +117,7 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 | Strider | <img src="https://github.com/blockutis/CC/assets/105829769/200d68c0-ffcf-4145-a3b6-8de194d816b0" width="24"> | 4 |
 | Turtle | <img src="https://github.com/blockutis/CC/assets/105829769/acd12307-200a-4357-9af7-0749c2af48bf" width="24"> | 4 |
 | Wolf | <img src="https://github.com/blockutis/CC/assets/105829769/f5ca974a-999d-4aaf-bce9-52bd0e01a25f" width="24"> | 4 |
-| Cats |  | 2 |
+| Cats | <img src="https://github.com/blockutis/CC/assets/105829769/1d910c1e-693a-4f24-988c-be6b93100166" width="48"> | 2 |
 | Axolotl |  | 2 |
 | Bat |  | 2 |
 | Dolphin |  | 2 |
