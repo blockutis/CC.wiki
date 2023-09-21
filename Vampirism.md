@@ -88,7 +88,7 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 | Polar Bear | <img src="https://github.com/blockutis/CC/assets/105829769/b1e94788-6103-4221-9aba-79f849a36dda" width="24"> | 8 |
 | Goat | <img src="https://github.com/blockutis/CC/assets/105829769/9ec6bd76-4e50-4e07-a87f-9a66c85a3509" width="24"> | 6 |
 | Horses | <img src="https://github.com/blockutis/CC/assets/105829769/08868197-5681-4895-88b0-02e233bfd3f5" width="72"> | 6 |
-| Llamas |  | 6 |
+| Llamas | <img src="https://github.com/blockutis/CC/assets/105829769/d9cded16-7519-4195-93e5-657403410b28" width="48"> | 6 |
 | Panda |  | 6 |
 | Pig |  | 6 |
 | Piglins |  | 6 |
