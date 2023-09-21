@@ -89,14 +89,7 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 <img src="https://github.com/blockutis/CC/assets/105829769/761486d4-e4f7-4e01-b5f9-34e7a8db11d3" width="24">
 <img src="https://github.com/blockutis/CC/assets/105829769/3754c574-6fba-4a57-ad29-9cf856cead2c" width="48">
 <img src="https://github.com/blockutis/CC/assets/105829769/33e98c4a-27ed-41fa-aac3-c56efc380678" width="24">
-
-
-
-
-
-
-
-
+<img src="https://github.com/blockutis/CC/assets/105829769/4c242bc0-da79-48d3-906f-a7b8a2bdb84c" width="24">
 
 
 | Mob  | Face | Blood (hunger) Recovered |
@@ -130,7 +123,7 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 | Dolphin | <img src="https://github.com/blockutis/CC/assets/105829769/761486d4-e4f7-4e01-b5f9-34e7a8db11d3" width="24"> | 2 |
 | Squids | <img src="https://github.com/blockutis/CC/assets/105829769/3754c574-6fba-4a57-ad29-9cf856cead2c" width="48"> | 2 |
 | Parrot | <img src="https://github.com/blockutis/CC/assets/105829769/33e98c4a-27ed-41fa-aac3-c56efc380678" width="24"> | 1 |
-| Fish |  | 1 |
+| Fish | <img src="https://github.com/blockutis/CC/assets/105829769/4c242bc0-da79-48d3-906f-a7b8a2bdb84c" width="24"> | 1 |
 
 
 
