@@ -75,6 +75,7 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 <img src="https://github.com/blockutis/CC/assets/105829769/fbdbc352-affe-45c3-8edb-ca8f34285813" width="24">
 <img src="https://github.com/blockutis/CC/assets/105829769/ee1da501-df1b-4d64-b478-d1bb08f9ebcd" width="70">
 <img src="https://github.com/blockutis/CC/assets/105829769/6cbd1e20-ac82-4c6f-b26a-151b7e1f86fa" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/5a98cf7d-a1d1-4ad3-ba39-beb6dedf25c8" width="24">
 
 
 
@@ -100,7 +101,7 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 | Pig | <img src="https://github.com/blockutis/CC/assets/105829769/fbdbc352-affe-45c3-8edb-ca8f34285813" width="24"> | 6 |
 | Piglins | <img src="https://github.com/blockutis/CC/assets/105829769/ee1da501-df1b-4d64-b478-d1bb08f9ebcd" width="70"> | 6 |
 | Ravager | <img src="https://github.com/blockutis/CC/assets/105829769/6cbd1e20-ac82-4c6f-b26a-151b7e1f86fa" width="24"> | 6 |
-| Sheep |  | 6 |
+| Sheep | <img src="https://github.com/blockutis/CC/assets/105829769/5a98cf7d-a1d1-4ad3-ba39-beb6dedf25c8" width="24"> | 6 |
 | Sniffer |  | 6 |
 | Fox |  | 5 |
 | Chicken |  | 4 |
