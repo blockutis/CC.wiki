@@ -140,8 +140,7 @@ Vampires can see their temperature at any time using the command **/v s,show**. 
 
 # Stakes and Holy Water
 A bloodlusting vampire is a very strong opponent. They are however very weak against wooden stakes and holy water. Rely on these two tools and you may protect yourself as the sun goes down.
-
- ........... **Wooden stakes** deal three times the damage of a diamond-sword to vampires. All of these items are considered wooden stakes: **Stick, Wooden Sword, Wooden Axe, Wooden Pickaxe, Wooden Spade, Wooden Hoe, Sign, Torch, Redstone Torch, Fence** and **Fence Gate**.
+<img src="https://github.com/blockutis/CC/assets/105829769/ba35c9a3-d1da-4000-bf7e-d05cd3d070cc" width="288">**Wooden stakes** deal three times the damage of a diamond-sword to vampires. All of these items are considered wooden stakes: **Stick, Wooden Sword, Wooden Axe, Wooden Pickaxe, Wooden Shovel, Wooden Hoe, Torch, Redstone Torch,** and **Soul Torch**.
 
 
 <img src="https://github.com/blockutis/CC/assets/105829769/b7675e39-5e82-43ea-9349-1969e5100bbf" width="32"> **Holy water is a splash potion**. The ingredients required are 1 [Infused Water]. Hold the Infused Water and right-click an altar of light to create the splash potion. In you inventory this potion is called **“Holy Water”** and has two effects. The potion cures those infected with the dark disease. It will not cure full vampires though. A vampire hit with holy water will suffer a **70% temperature increase**. This means vampire will go blind and catch fire if they are hit by two holy water potions. The only damage taken is the one from burning but as the vampire is in no condition to fight the best way of action in that case is to flee before someone gets close with a wooden stake.
