@@ -67,9 +67,9 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 
 | Mob  | Blood (hunger) Recovered |
 | - | - |
-| Player <img src="https://github.com/blockutis/CC/assets/105829769/fc8d7603-2056-45c0-ba6d-0ca9f62576bc" width="16"> | 40 |
-| Ender Dragon <img src="https://github.com/blockutis/CC/assets/105829769/1341db57-a98a-4404-bc7c-8d8737223ee4" width="16"> | 40 |
-| Villagers <img src="https://github.com/blockutis/CC/assets/105829769/77c9c894-1de8-49f7-ad88-0953c49d8f01" width="32"> | 12 |
+| Player <img src="https://github.com/blockutis/CC/assets/105829769/fc8d7603-2056-45c0-ba6d-0ca9f62576bc" width="24"> | 40 |
+| Ender Dragon <img src="https://github.com/blockutis/CC/assets/105829769/1341db57-a98a-4404-bc7c-8d8737223ee4" width="24"> | 40 |
+| Villagers <img src="https://github.com/blockutis/CC/assets/105829769/77c9c894-1de8-49f7-ad88-0953c49d8f01" width="48"> | 12 |
 | Illagers | 10 |
 | Camel | 8 |
 | Cows | 8 |
