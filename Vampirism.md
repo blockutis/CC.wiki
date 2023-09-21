@@ -92,7 +92,7 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 <img src="https://github.com/blockutis/CC/assets/105829769/4c242bc0-da79-48d3-906f-a7b8a2bdb84c" width="72">
 
 
-| Mob  | Face | Blood (hunger) Recovered |
+| Mob  | Face | Blood (hunger) Value |
 | - | - | - |
 | Player | <img src="https://github.com/blockutis/CC/assets/105829769/fc8d7603-2056-45c0-ba6d-0ca9f62576bc" width="24"> | 40 |
 | Ender Dragon | <img src="https://github.com/blockutis/CC/assets/105829769/1341db57-a98a-4404-bc7c-8d8737223ee4" width="24"> | 40 |
