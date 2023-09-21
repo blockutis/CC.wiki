@@ -61,11 +61,10 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 
 # The Vampire Dining Table
 
-| First Header        | Second Header |
-| ------------------- | ------------- |
-| Content Cell        | Content Cell  |
-| Content Cell        | Content Cell  |
-
+| Mob  | Blood (hunger) Recovered |
+| - | - |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 
 
