@@ -61,8 +61,16 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 
 # The Vampire Dining Table
 
-<img src="https://github.com/blockutis/CC/assets/105829769/1341db57-a98a-4404-bc7c-8d8737223ee4" width="16">
-<img src="https://github.com/blockutis/CC/assets/105829769/77c9c894-1de8-49f7-ad88-0953c49d8f01" width="32">
+<img src="https://github.com/blockutis/CC/assets/105829769/1341db57-a98a-4404-bc7c-8d8737223ee4" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/77c9c894-1de8-49f7-ad88-0953c49d8f01" width="48">
+<img src="https://github.com/blockutis/CC/assets/105829769/de4a4cc4-8253-40a5-afa5-93a05867c94c" width="48">
+<img src="https://github.com/blockutis/CC/assets/105829769/f312e59d-cd39-4b24-9658-376f609ee961" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/cf9e96b3-40d7-453e-987a-3ebf4ee6a915" width="48">
+<img src="https://github.com/blockutis/CC/assets/105829769/70cccd48-7f17-441a-9578-34ccfb6d6646" width="24">
+
+
+
+
 
 
 | Mob  | Blood (hunger) Recovered |
@@ -70,10 +78,10 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 | Player <img src="https://github.com/blockutis/CC/assets/105829769/fc8d7603-2056-45c0-ba6d-0ca9f62576bc" width="24"> | 40 |
 | Ender Dragon <img src="https://github.com/blockutis/CC/assets/105829769/1341db57-a98a-4404-bc7c-8d8737223ee4" width="24"> | 40 |
 | Villagers <img src="https://github.com/blockutis/CC/assets/105829769/77c9c894-1de8-49f7-ad88-0953c49d8f01" width="48"> | 12 |
-| Illagers | 10 |
-| Camel | 8 |
-| Cows | 8 |
-| Hoglin | 8 |
+| Illagers <img src="https://github.com/blockutis/CC/assets/105829769/de4a4cc4-8253-40a5-afa5-93a05867c94c" width="48"> | 10 |
+| Camel <img src="https://github.com/blockutis/CC/assets/105829769/f312e59d-cd39-4b24-9658-376f609ee961" width="24"> | 8 |
+| Cows <img src="https://github.com/blockutis/CC/assets/105829769/cf9e96b3-40d7-453e-987a-3ebf4ee6a915" width="48"> | 8 |
+| Hoglin <img src="https://github.com/blockutis/CC/assets/105829769/70cccd48-7f17-441a-9578-34ccfb6d6646" width="24"> | 8 |
 | Polar Bear | 8 |
 | Goat | 6 |
 | Horses | 6 |
