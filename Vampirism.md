@@ -72,6 +72,9 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 <img src="https://github.com/blockutis/CC/assets/105829769/08868197-5681-4895-88b0-02e233bfd3f5" width="72">
 <img src="https://github.com/blockutis/CC/assets/105829769/d9cded16-7519-4195-93e5-657403410b28" width="48">
 <img src="https://github.com/blockutis/CC/assets/105829769/5409d4b4-8c66-46a0-af44-94d7de9d285f" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/fbdbc352-affe-45c3-8edb-ca8f34285813" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/ee1da501-df1b-4d64-b478-d1bb08f9ebcd" width="70">
+<img src="https://github.com/blockutis/CC/assets/105829769/6cbd1e20-ac82-4c6f-b26a-151b7e1f86fa" width="24">
 
 
 
@@ -94,9 +97,9 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 | Horses | <img src="https://github.com/blockutis/CC/assets/105829769/08868197-5681-4895-88b0-02e233bfd3f5" width="72"> | 6 |
 | Llamas | <img src="https://github.com/blockutis/CC/assets/105829769/d9cded16-7519-4195-93e5-657403410b28" width="48"> | 6 |
 | Panda | <img src="https://github.com/blockutis/CC/assets/105829769/5409d4b4-8c66-46a0-af44-94d7de9d285f" width="24"> | 6 |
-| Pig |  | 6 |
-| Piglins |  | 6 |
-| Ravager |  | 6 |
+| Pig | <img src="https://github.com/blockutis/CC/assets/105829769/fbdbc352-affe-45c3-8edb-ca8f34285813" width="24"> | 6 |
+| Piglins | <img src="https://github.com/blockutis/CC/assets/105829769/ee1da501-df1b-4d64-b478-d1bb08f9ebcd" width="70"> | 6 |
+| Ravager | <img src="https://github.com/blockutis/CC/assets/105829769/6cbd1e20-ac82-4c6f-b26a-151b7e1f86fa" width="24"> | 6 |
 | Sheep |  | 6 |
 | Sniffer |  | 6 |
 | Fox |  | 5 |
