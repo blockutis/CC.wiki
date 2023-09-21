@@ -63,7 +63,7 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 
 | Mob  | Blood (hunger) Recovered |
 | - | - |
-| PLAYER ![image](https://github.com/blockutis/CC/assets/105829769/fc8d7603-2056-45c0-ba6d-0ca9f62576bc) | 40 |
+| PLAYER <img src="https://github.com/blockutis/CC/assets/105829769/fc8d7603-2056-45c0-ba6d-0ca9f62576bc" width="16"> | 40 |
 | ENDER_DRAGON | 40 |
 | VILLAGERS | 12 |
 | ILLAGERS | 10 |
