@@ -53,6 +53,7 @@ A Lapis Lazuli Block with these blocks within a **10 block radius**:
 - 5 Dandelions
 - 5 Poppies
 - 2 Diamond Blocks
+
 The altar of light **removes the dark disease for free**. To **cure yourself** from vampirism you need these items: 1 Water Bucket, 1 Diamond, 20 Sugar, and 20 Wheat. To create **holy water**, you need these items in your inventory: 1 Infused Water and 1 Lapis Lazuli. Right click the Lapis Lazuli Block with the Infused Water. Only non-vampires can create holy water.
 
 # Offer and Accept Blood
