@@ -84,6 +84,13 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 <img src="https://github.com/blockutis/CC/assets/105829769/acd12307-200a-4357-9af7-0749c2af48bf" width="24">
 <img src="https://github.com/blockutis/CC/assets/105829769/f5ca974a-999d-4aaf-bce9-52bd0e01a25f" width="24">
 <img src="https://github.com/blockutis/CC/assets/105829769/1d910c1e-693a-4f24-988c-be6b93100166" width="48">
+<img src="https://github.com/blockutis/CC/assets/105829769/af2f0c0c-de4b-4167-8933-ffb57717721a" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/3231b6a4-c644-48c4-922c-e5623d8b4105" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/761486d4-e4f7-4e01-b5f9-34e7a8db11d3" width="24">
+<img src="https://github.com/blockutis/CC/assets/105829769/3754c574-6fba-4a57-ad29-9cf856cead2c" width="48">
+<img src="https://github.com/blockutis/CC/assets/105829769/33e98c4a-27ed-41fa-aac3-c56efc380678" width="24">
+
+
 
 
 
@@ -118,11 +125,11 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 | Turtle | <img src="https://github.com/blockutis/CC/assets/105829769/acd12307-200a-4357-9af7-0749c2af48bf" width="24"> | 4 |
 | Wolf | <img src="https://github.com/blockutis/CC/assets/105829769/f5ca974a-999d-4aaf-bce9-52bd0e01a25f" width="24"> | 4 |
 | Cats | <img src="https://github.com/blockutis/CC/assets/105829769/1d910c1e-693a-4f24-988c-be6b93100166" width="48"> | 2 |
-| Axolotl |  | 2 |
-| Bat |  | 2 |
-| Dolphin |  | 2 |
-| Squids |  | 2 |
-| Parrot |  | 1 |
+| Axolotl | <img src="https://github.com/blockutis/CC/assets/105829769/af2f0c0c-de4b-4167-8933-ffb57717721a" width="24"> | 2 |
+| Bat | <img src="https://github.com/blockutis/CC/assets/105829769/3231b6a4-c644-48c4-922c-e5623d8b4105" width="24"> | 2 |
+| Dolphin | <img src="https://github.com/blockutis/CC/assets/105829769/761486d4-e4f7-4e01-b5f9-34e7a8db11d3" width="24"> | 2 |
+| Squids | <img src="https://github.com/blockutis/CC/assets/105829769/3754c574-6fba-4a57-ad29-9cf856cead2c" width="48"> | 2 |
+| Parrot | <img src="https://github.com/blockutis/CC/assets/105829769/33e98c4a-27ed-41fa-aac3-c56efc380678" width="24"> | 1 |
 | Fish |  | 1 |
 
 
