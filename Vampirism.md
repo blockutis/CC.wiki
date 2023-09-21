@@ -57,7 +57,16 @@ A Lapis Lazuli Block with these blocks within a **10 block radius**:
 The altar of light **removes the dark disease for free**. To **cure yourself** from vampirism you need these items: 1 Water Bucket, 1 Diamond, 20 Sugar, and 20 Wheat. To create **holy water**, you need these items in your inventory: 1 Infused Water and 1 Lapis Lazuli. Right click the Lapis Lazuli Block with the Infused Water. Only non-vampires can create holy water.
 
 # Offer and Accept Blood
-Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a,accept** to trade blood. What you actually trade is food-level. This way vampires can have **“blood-slaves”**. It’s also a way to **transfer the dark disease**. You can at most offer 20 (all your blood). If you offer all 20 the infection risk is 100%. If you offer 4 the risk is 20% etc. Drinking blood from others is **visible to others**. If you want to keep your vampirism secret you must thus avoid drinking blood in crowded areas. Finally we suggest you try drinking blood from yourself. **Try /v offer [YourOwnPlayerName].**
+Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a,accept** to trade blood. This way vampires can have **“blood-slaves”**. It’s also a way to **transfer the dark disease**. You can at most offer 20 (all your blood). If you offer all 20 the infection risk is 100%. If you offer 4 the risk is 20% etc. Drinking blood from others is **visible to others**. If you want to keep your vampirism secret you must thus avoid drinking blood in crowded areas. Finally we suggest you try drinking blood from yourself. **Try /v offer [YourOwnPlayerName].**
+
+# The Vampire Dining Table
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
 
 
 
