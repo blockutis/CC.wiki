@@ -63,8 +63,37 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 
 | Mob  | Blood (hunger) Recovered |
 | - | - |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| PLAYER | 40 |
+| ENDER_DRAGON | 40 |
+| VILLAGERS | 12 |
+| ILLAGERS | 10 |
+| WITCH | 10 |
+| CAMEL | 8 |
+| COWS | 8 |
+| HOGLIN | 8 |
+| POLAR_BEAR | 8 |
+| GOAT | 6 |
+| HORSES | 6 |
+| LLAMAS | 6 |
+| PANDA | 6 |
+| PIG | 6 |
+| PIGLINS | 6 |
+| RAVAGER | 6 |
+| SHEEP | 6 |
+| SNIFFER | 6 |
+| FOX | 5 |
+| CHICKEN | 4 |
+| RABBIT | 4 |
+| STRIDER | 4 |
+| TURTLE | 4 |
+| WOLF | 4 |
+| CAT | 2 |
+| AXOLOTL | 2 |
+| BAT | 2 |
+| DOLPHIN | 2 |
+| SQUIDS | 2 |
+| PARROT | 1 |
+| FISH | 1 |
 
 
 
