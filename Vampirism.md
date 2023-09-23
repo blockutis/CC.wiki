@@ -153,18 +153,21 @@ This means that a Wooden Sword will deal 1 more heart (2 damage) of damage than 
 This potion has two effects: it cures those partially infected with the dark disease, and deals 5 damage to vampires (a bit stronger than a Harming II potion).
 
 # Bloodlust
-Bloodlust is the main vampire advantage. During bloodlust, vampires get Strength II, Speed III, and Jump Boost III. While in bloodlust, the 15% damage buff that vampires get in close combat can stack with the Strength effect. Vampires usually have a long lasting food level. In bloodlust however their food level will drop quickly on a time basis. After one minute the vampire is too hungry/thirsty to use bloodlust. A vampire in bloodlust emits a smoke-trail while moving.
+Bloodlust is the main vampire advantage. It is toggled on and off with **/v b,bloodlust**. During bloodlust, vampires get Strength II, Speed III, and Jump Boost III. While in bloodlust, the 15% damage buff that vampires get in close combat can stack with the Strength effect. Vampires usually have a long lasting food level. In bloodlust however their food level will drop quickly on a time basis. After one minute the vampire is too hungry/thirsty to use bloodlust. A vampire in bloodlust emits a smoke-trail while moving.
 
 # Night Vision
-Vampires can use night vision any time they want. It can be toggled on and off using the command “/v n”. The night vision is free and does not consume food level. It works just like the potion effect but you don’t emit particles. This way others can’t see you are using night vision.
+Vampires can use night vision any time they want. It can be toggled on and off using the command **/v n**. The night vision is free and does not consume food level. It works just like the potion effect but you don’t emit particles. This way others can’t see you are using night vision.
 
 # Bat Transformation
-Vampires can transform into a bat any time they want. It can be toggled on and off using the command "/v bat". While in bat form, vampires become a bat and emit a smoke trail, and will not be targeted by monsters, but get Weakness to prevent abusing the power. Similar to bloodlust, a vampire's food level will drop while in bat form.
+Vampires can transform into a bat any time they want. It can be toggled on and off using the command **/v bat**. While in bat form, vampires become a bat and emit a smoke trail, and will not be targeted by monsters, but get Weakness to prevent abusing the power. Similar to bloodlust, a vampire's food level will drop while in bat form.
 
 # Vampire Spells
 <img src="https://github.com/blockutis/CC/assets/105829769/ef27c1d4-934a-437d-ad55-7219ec3baefa" width="48">
-Vampires get the ability to use a couple of vampire spells, by using their Vampiric Spellbook. A Vampiric Spellbook is obtainable by bringing a book and 1 redstone to an altar of darkness.
+
+Vampires get the ability to use a couple of vampire spells, by using their **Vampiric Spellbook**. A Vampiric Spellbook is obtainable by bringing **a book and 1 redstone** to an **Altar of Darkness**.
+
 ### Life Drain
 By holding right-click with the Vampiric Spellbook, vampires can drain the life of living creatures, while healing themselves. This ability drains hunger.
+
 ### Enthrall
 By left-clicking with the Vampiric Spellbook, vampires can enthrall most weaker custom mobs. The mob will temporarily fight for the vampire, attacking other mobs until either it dies or 30 seconds have passed.
