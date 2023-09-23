@@ -161,9 +161,8 @@ Vampires can use night vision any time they want. It can be toggled on and off u
 # Bat Transformation
 Vampires can transform into a bat any time they want. It can be toggled on and off using the command "/v bat". While in bat form, vampires become a bat and emit a smoke trail, and will not be targeted by monsters, but get Weakness to prevent abusing the power. Similar to bloodlust, a vampire's food level will drop while in bat form.
 
-<img src="https://github.com/blockutis/CC/assets/105829769/ef27c1d4-934a-437d-ad55-7219ec3baefa" width="48">
-
 # Vampire Spells
+<img src="https://github.com/blockutis/CC/assets/105829769/ef27c1d4-934a-437d-ad55-7219ec3baefa" width="48">
 Vampires get the ability to use a couple of vampire spells, by using their Vampiric Spellbook. A Vampiric Spellbook is obtainable by bringing a book and 1 redstone to an altar of darkness.
 ### Life Drain
 By holding right-click with the Vampiric Spellbook, vampires can drain the life of living creatures, while healing themselves. This ability drains hunger.
