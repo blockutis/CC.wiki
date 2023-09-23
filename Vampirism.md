@@ -41,7 +41,11 @@ A Gold Block with these blocks within a 10 block radius:
 - 5 Dead Bush
 - 2 Diamond Block
 
-The altar of darkness can be used to contract the dark disease that, after some time, will turn you into a vampire (you will _**not**_ turn instantly). To activate the altar you need these items in your inventory: 1 Mushroom Stew, 10 Bones, 10 Gunpowder, and 10 Redstone
+The altar of darkness can be used to contract the dark disease that, after some time, will turn you into a vampire (you will _**not**_ turn instantly). To activate the altar you need these items in your inventory: 1 Mushroom Stew, 10 Bones, 10 Gunpowder, and 10 Redstone Dust.
+
+If a vampire uses the altar of darkness, they can activate an **Undying Night** which lasts 30 minutes. During Undying Night, nighttime cannot be skipped by sleeping. To activate it you need these items in your inventory: 1 Netherite Ingot, 1 Echo Shard, and 1 Ghast Tear.
+
+If a vampire brings a book to the altar of darkness, they can enchant it into a **Vampiric Spellbook** with 1 Redstone Dust.
 
 ### Altar of Light
 <img src="https://github.com/blockutis/CC/assets/105829769/3de79f0a-b945-40b6-ba91-30fb1eb6e9edg" width="400">
@@ -164,7 +168,7 @@ Vampires can transform into a bat any time they want. It can be toggled on and o
 # Vampire Spells
 <img src="https://github.com/blockutis/CC/assets/105829769/ef27c1d4-934a-437d-ad55-7219ec3baefa" width="48">
 
-Vampires get the ability to use a couple of vampire spells, by using their **Vampiric Spellbook**. A Vampiric Spellbook is obtainable by bringing **a book and 1 redstone** to an **Altar of Darkness**.
+Vampires get the ability to use a couple of vampire spells, by using their **Vampiric Spellbook**. A Vampiric Spellbook is obtainable by bringing **1 Book and 1 Redstone Dust** to an **Altar of Darkness**.
 
 ### Life Drain
 By holding right-click with the Vampiric Spellbook, vampires can drain the life of living creatures, while healing themselves. This ability drains hunger.
