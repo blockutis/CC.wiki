@@ -163,7 +163,7 @@ Bloodlust is the main vampire advantage. It is toggled on and off with **/v b,bl
 Vampires can use night vision any time they want. It can be toggled on and off using the command **/v n**. The night vision is free and does not consume food level. It works just like the potion effect but you don’t emit particles. This way others can’t see you are using night vision.
 
 # Bat Transformation
-Vampires can transform into a bat any time they want. It can be toggled on and off using the command **/v bat**. While in bat form, vampires become a bat and emit a smoke trail, and will not be targeted by monsters, but get Weakness to prevent abusing the power. Similar to bloodlust, a vampire's food level will drop while in bat form.
+Vampires can transform into a bat any time they want. It can be toggled on and off using the command **/v bat**. While in bat form, vampires become a bat and emit a smoke trail, and will not be targeted by monsters, but become weaker. Similar to bloodlust, a vampire's food level will drop while in bat form.
 
 # Vampire Spells
 <img src="https://github.com/blockutis/CC/assets/105829769/ef27c1d4-934a-437d-ad55-7219ec3baefa" width="48">
