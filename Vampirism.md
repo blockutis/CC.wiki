@@ -7,10 +7,10 @@ Ancient powers of true **light and darkness** have awoken. Through the use of **
 - spreads the dark disease through combat and exchanging their own blood.
 - kill and drink blood instead of eating food.
 - regenerate health quickly at the expense of food level.
-- won’t be attacked by monsters unless the vampire attacks first.
+- won’t be attacked by monsters unless the vampire attacks first. 
 - deal 15% more damage during close combat.
-- have long lasting food level unless in bloodlust mode.
-- move faster, jump higher and deal 15% more damage during bloodlust.
+- have long lasting food level unless in bloodlust mode or bat form.
+- move faster, jump higher and get strength 2 during bloodlust.
 
 # Commands
 - **/v ?,h,help**
@@ -143,16 +143,29 @@ A bloodlusting vampire is a very strong opponent. They are however very weak aga
 
 <img src="https://github.com/blockutis/CC/assets/105829769/ba35c9a3-d1da-4000-bf7e-d05cd3d070cc" width="432">
 
-**Wooden stakes** deal three times the damage of a diamond-sword to vampires. All of these items are considered wooden stakes: **Stick, Wooden Sword, Wooden Axe, Wooden Pickaxe, Wooden Shovel, Wooden Hoe, Torch, Redstone Torch,** and **Soul Torch**.
+**Wooden stakes** deal 3 extra hearts (6 damage) of damage to vampires. All of these items are considered wooden stakes: **Stick, Wooden Sword, Wooden Axe, Wooden Pickaxe, Wooden Shovel, Wooden Hoe, Torch, Redstone Torch,** and **Soul Torch**.
 
+This means that a Wooden Sword will deal 1 more heart (2 damage) of damage than a Netherite Sword against vampires.
 
 <img src="https://github.com/blockutis/CC/assets/105829769/b7675e39-5e82-43ea-9349-1969e5100bbf" width="48">
 
-**Holy water is a splash potion**. The ingredients required are 1 [Infused Water]. Hold the Infused Water and right-click an altar of light to create the splash potion. In you inventory this potion is called **“Holy Water”** and has two effects. The potion cures those infected with the dark disease. It will not cure full vampires though. A vampire hit with holy water will suffer a **70% temperature increase**. This means vampire will go blind and catch fire if they are hit by two holy water potions. The only damage taken is the one from burning but as the vampire is in no condition to fight the best way of action in that case is to flee before someone gets close with a wooden stake.
+**Holy water is a splash potion**. The ingredients required are 1 [Infused Water]. Hold the Infused Water and right-click an altar of light to create the holy water splash potion.
+This potion has two effects: it cures those partially infected with the dark disease, and deals 5 damage to vampires (a bit stronger than a Harming II potion).
 
 # Bloodlust
-Bloodlust is the main vampire advantage. During bloodlust, damage is increased by 15%, but most importantly the vampires **run with intense speed and jump incredibly high** with increased air maneuvering. During bloodlust you will have Speed 3 and Jump 3. Vampires usually have a stationary food level. In bloodlust their food level will however drop on a time basis. After one minute the vampire is too hungry/thirsty to use bloodlust. A vampire in bloodlust emits a smoke-trail while moving. Apart from being a nice effect it’s a way to distinguish vampires from flyhackers.
+Bloodlust is the main vampire advantage. During bloodlust, vampires get Strength II, Speed III, and Jump Boost III. While in bloodlust, the 15% damage buff that vampires get in close combat can stack with the Strength effect. Vampires usually have a long lasting food level. In bloodlust however their food level will drop quickly on a time basis. After one minute the vampire is too hungry/thirsty to use bloodlust. A vampire in bloodlust emits a smoke-trail while moving.
 
 # Night Vision
 Vampires can use night vision any time they want. It can be toggled on and off using the command “/v n”. The night vision is free and does not consume food level. It works just like the potion effect but you don’t emit particles. This way others can’t see you are using night vision.
 
+# Bat Transformation
+Vampires can transform into a bat any time they want. It can be toggled on and off using the command "/v bat". While in bat form, vampires become a bat and emit a smoke trail, and will not be targeted by monsters, but get Weakness to prevent abusing the power. Similar to bloodlust, a vampire's food level will drop while in bat form.
+
+<img src="https://github.com/blockutis/CC/assets/105829769/ef27c1d4-934a-437d-ad55-7219ec3baefa" width="48">
+
+# Vampire Spells
+Vampires get the ability to use a couple of vampire spells, by using their Vampiric Spellbook. A Vampiric Spellbook is obtainable by bringing a book and 1 redstone to an altar of darkness.
+### Life Drain
+By holding right-click with the Vampiric Spellbook, vampires can drain the life of living creatures, while healing themselves. This ability drains hunger.
+### Enthrall
+By left-clicking with the Vampiric Spellbook, vampires can enthrall most weaker custom mobs. The mob will temporarily fight for the vampire, attacking other mobs until either it dies or 30 seconds have passed.
