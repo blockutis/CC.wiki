@@ -138,7 +138,7 @@ The Sun is the main vampire _**dis**_-advantage. When vampires are exposed to su
 | 30% | Nausea, Weakness |
 | 50% | Nausea, Weakness, Slowness, |
 | 80% | Nausea, Weakness, Slowness, Blindness |
-| 90% | Nausea, Weakness, Slowness, Blindness, Burning |
+| 100% | Nausea, Weakness, Slowness, Blindness, Burning |
 
 Vampires can see their temperature at any time using the command **/v s,show**. In full cover vampires will cool down. Vampires will start heating up if they are exposed to the sun during a clear, sunny day.
 
