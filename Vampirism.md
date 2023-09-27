@@ -156,6 +156,12 @@ This means that a Wooden Sword will deal 1 more heart (2 damage) of damage than 
 **Holy water is a splash potion**. The ingredients required are 1 [Infused Water]. Hold the Infused Water and right-click an altar of light to create the holy water splash potion.
 This potion has two effects: it cures those partially infected with the dark disease, and deals 5 damage to vampires (a bit stronger than a Harming II potion).
 
+**Infused Water** is a Brewery drink. 
+
+Ingredients: Lapis Lazuli, Glowstone Dust, Torchflower
+
+Cook time: Short
+
 # Bloodlust
 Bloodlust is the main vampire advantage. It is toggled on and off with **/v b,bloodlust**. During bloodlust, vampires get Strength II, Speed III, and Jump Boost III. While in bloodlust, the 15% damage buff that vampires get in close combat can stack with the Strength effect. Vampires usually have a long lasting food level. In bloodlust however their food level will drop quickly on a time basis. After one minute the vampire is too hungry/thirsty to use bloodlust. A vampire in bloodlust emits a smoke-trail while moving.
 
