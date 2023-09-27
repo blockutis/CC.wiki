@@ -157,9 +157,7 @@ This means that a Wooden Sword will deal 1 more heart (2 damage) of damage than 
 This potion has two effects: it cures those partially infected with the dark disease, and deals 5 damage to vampires (a bit stronger than a Harming II potion).
 
 **Infused Water** is a Brewery drink. 
-
 Ingredients: Lapis Lazuli, Glowstone Dust, Torchflower
-
 Cook time: Short
 
 # Bloodlust
