@@ -13,3 +13,5 @@ Welcome to the CladeCraft Wiki!
 ## [Vampirism](https://github.com/blockutis/CC/wiki/Vampirism)
 
 ## [Vote Links](https://github.com/blockutis/CC/wiki/Vote)
+
+## [Brewery](https://github.com/DieReicheErethons/Brewery/wiki/Homepage)
