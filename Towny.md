@@ -456,7 +456,7 @@ The other groups are:
 
 ### []()Setting perms in-game with commands
 <p><a href="https://www.youtube.com/watch?v=wvshFTv3l6A"><img alt="Click here for Major Graft's Plot Permission Video" src="https://img.youtube.com/vi/wvshFTv3l6A/0.jpg" align=right height="200"></a>
-Setting perms for your town's public land or your personal plots is easy! There are two distinct levels of protection provided by towns. First are the town blocks, protected because they are part of a town and not owned by anyone. When you enter one of these plots from the wilderness or an owned plot the notification will show "~ Unowned". Mayors are able to set the permission for unowned plots using the the `/town set perm` command. A full list of commands is on the [commands](https://github.com/blockutis/CC/wiki/Towny-Commands) page, here are some examples:
+Setting perms for your town's public land or your personal plots is easy! There are two distinct levels of protection provided by towns. First are the town blocks, protected because they are part of a town and not owned by anyone. When you enter one of these plots from the wilderness or an owned plot the notification will show "~ Unowned". Mayors are able to set the permission for unowned plots using the the `/town set perm` command. A full list of commands is on the [All commands are found on the Wiki's Commands page.](https://github.com/blockutis/CC/wiki/Towny-Commands) page, here are some examples:
 
 -   `/town set perm {on/off}` - This turns on or off all permissions for all perm-types and all perm-groups.
 -   `/town set perm ally {on/off}` - This turns on or off all perm-types and for the town's allies (Nations to which their nation is allied with.)
