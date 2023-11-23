@@ -5,7 +5,7 @@ Ancient powers of true **light and darkness** have awoken. Through the use of **
 - are destroyed by sunlight.
 - are extremely vulnerable to wood and holy water.
 - spreads the dark disease through combat and exchanging their own blood.
-- kill and drink blood instead of eating food.
+- kill and drink blood or eat raw meats instead of eating regular food.
 - regenerate health quickly at the expense of food level.
 - won’t be attacked by monsters unless the vampire attacks first. 
 - deal 15% more damage during close combat.
