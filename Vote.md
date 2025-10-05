@@ -11,7 +11,6 @@
 ## **8 -** [Minecraft.buzz](https://minecraft.buzz/vote/7031)
 
 ## Extra Links:
-## **9 -** [Minecraftservers.biz](https://minecraftservers.biz/servers/150337/#vote_now)
-## **10 -** [MinecraftList](https://minecraftlist.org/vote/23894)
-## **11 -** [Minecraft Survival Servers](https://minecraftsurvivalservers.com/vote/137)
-## **12 -** [Minecraft-statistic](https://minecraft-statistic.net/en/server/cladecraft.html)
+## **9 -** [MinecraftList](https://minecraftlist.org/vote/23894)
+## **10 -** [Minecraft Survival Servers](https://minecraftsurvivalservers.com/vote/137)
+## **11 -** [Minecraft-statistic](https://minecraft-statistic.net/en/server/cladecraft.html)
