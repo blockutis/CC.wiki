@@ -95,7 +95,7 @@ Anyone (both vampires and humans) can use the commands **/v o,offer** and **/v a
 <img src="https://github.com/blockutis/CC/assets/105829769/33e98c4a-27ed-41fa-aac3-c56efc380678" width="24">
 <img src="https://github.com/blockutis/CC/assets/105829769/4c242bc0-da79-48d3-906f-a7b8a2bdb84c" width="72">
 
-
+Hunger gained is based on damage dealt. Mobs with higher "Blood Value" feed you more.
 | Mob  | Face | Blood (hunger) Value |
 | - | - | - |
 | Player | <img src="https://github.com/blockutis/CC/assets/105829769/fc8d7603-2056-45c0-ba6d-0ca9f62576bc" width="24"> | 40 |
