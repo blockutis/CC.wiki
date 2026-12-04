@@ -161,7 +161,7 @@ Ingredients: Lapis Lazuli, Glowstone Dust, Torchflower
 Cook time: Short
 
 # Bloodlust
-Bloodlust is the main vampire advantage. It is toggled on and off with **/v b,bloodlust**. During bloodlust, vampires get Strength II, Speed III, and Jump Boost III. While in bloodlust, the 15% damage buff that vampires get in close combat can stack with the Strength effect. Vampires usually have a long lasting food level. In bloodlust however their food level will drop quickly on a time basis. After one minute the vampire is too hungry/thirsty to use bloodlust. A vampire in bloodlust emits a smoke-trail while moving.
+Bloodlust is the main vampire advantage, and can only be used at night. It is toggled on and off with **/v b,bloodlust**. During bloodlust, vampires get Strength II, Speed III, and Jump Boost III. While in bloodlust, the 15% damage buff that vampires get in close combat can stack with the Strength effect. Vampires usually have a long lasting food level. In bloodlust however their food level will drop quickly on a time basis. After one minute the vampire is too hungry/thirsty to use bloodlust. A vampire in bloodlust emits a smoke-trail while moving.
 
 # Night Vision
 Vampires can use night vision any time they want. It can be toggled on and off using the command **/v n**. The night vision is free and does not consume food level. It works just like the potion effect but you don’t emit particles. This way others can’t see you are using night vision.
